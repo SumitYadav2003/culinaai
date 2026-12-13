@@ -119,6 +119,9 @@ class CompatModel:
                 return r.choices[0].message.content or ""
             except Exception as exc:
                 last = exc
+                low = str(exc).lower()
+                if "per day" in low or "perday" in low or "daily" in low:
+                    sys.exit("Daily limit reached for this model. Everything finished so far is saved. Run the same command again after the reset.")
         raise RuntimeError(f"model call failed after retries: {last}")
 
 
@@ -369,7 +372,9 @@ def main():
     if os.path.exists(a.out):
         for line in open(a.out, encoding="utf-8"):
             if line.strip():
-                r = json.loads(line); done.add((r["case"], r["condition"], r["repeat"]))
+                r = json.loads(line)
+                if r.get("delivered") != "error":
+                    done.add((r["case"], r["condition"], r["repeat"]))
         print(f"resuming: {len(done)} runs already in {a.out}")
     n_done = 0
     with open(a.out, "a", encoding="utf-8") as out:

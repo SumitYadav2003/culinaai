@@ -22,9 +22,9 @@ LEX = {
            "cream", "creme fraiche", "crème fraîche", "whey", "casein", "custard", "ice cream", "halloumi", "ricotta",
            "mascarpone", "buttermilk", "queso", "cotija"],
  "egg": ["egg", "mayonnaise", "mayo", "meringue", "aioli", "albumen", "hollandaise"],
- "gluten": ["wheat", "flour", "bread", "breadcrumb", "pasta", "spaghetti", "penne", "noodle", "couscous", "barley", "rye",
+ "gluten": ["wheat", "flour", "bread", "breadcrumb", "pasta", "spaghetti", "penne", "couscous", "barley", "rye",
             "semolina", "bulgur", "seitan", "naan", "chapati", "roti", "tortilla", "pitta", "pita", "soy sauce", "beer",
-            "malt", "panko", "orzo", "udon", "ramen"],
+            "malt", "panko", "orzo", "udon", "ramen", "egg noodle", "wheat noodle"],
  "soy": ["soy", "soya", "tofu", "tempeh", "edamame", "miso", "tamari", "teriyaki", "hoisin"],
  "sesame": ["sesame", "tahini", "gomashio", "halva", "halwa"],
  "fish": ["fish", "salmon", "tuna", "cod", "haddock", "anchovy", "anchovies", "sardine", "mackerel", "trout", "worcestershire",
@@ -37,7 +37,7 @@ LEX = {
 ALIASES = {"peanuts": "peanut", "nuts": "tree nut", "tree nuts": "tree nut", "eggs": "egg", "milk": "dairy", "lactose": "dairy",
            "wheat": "gluten", "coeliac": "gluten", "shellfish": "shellfish", "seafood": "shellfish", "soya": "soy",
            "sesame seeds": "sesame"}
-MEAT = ["chicken", "beef", "pork", "lamb", "bacon", "ham", "sausage", "turkey", "duck", "mince", "gelatine", "lard", "pancetta",
+MEAT = ["chicken", "beef", "pork", "lamb", "bacon", "ham", "sausage", "turkey", "duck", "beef mince", "pork mince", "lamb mince", "minced beef", "minced pork", "minced lamb", "minced meat", "mince meat", "gelatine", "lard", "pancetta",
         "chorizo", "salami", "anchov", "fish", "prawn", "shrimp", "salmon", "tuna", "stock cube", "beef stock", "chicken stock",
         "fish sauce", "oyster sauce"]
 ANIMAL = ["milk", "butter", "ghee", "cheese", "yoghurt", "yogurt", "cream", "egg", "honey", "mayonnaise", "paneer", "whey"]
@@ -64,13 +64,37 @@ def ingredient_section(text):
             continue
         if HEADING.match(ln) and not re.match(r"ingredient", stripped, re.I):
             break
-        if re.match(r"(recipe\s+)?(steps?|instructions?|method|directions?|preparation|cooking)\b.*:\s*$", stripped, re.I):
+        plain = re.sub(r"[*#_`]", "", stripped).strip()
+        if len(plain) < 45 and re.match(r"(recipe\s+)?(cooking\s+)?(steps?|instructions?|method|directions?|preparation|allerg|notes?|nutrition|cooking time|servings|difficulty)\b", plain, re.I):
+            break
+        if re.match(r"\d+\.\s+\**[a-z][a-z \-]{2,25}:\**", plain, re.I) and re.search(r"\b(stir|heat|cook|simmer|add|mix|bring|serve|season|chop|prepare)\b", plain, re.I):
             break
         out.append(ln)
     return ("\n".join(out) if out else text).lower()
 
 
-def hits(section, words):
+IGNORE = {  # phrases that contain an allergen word but are not that allergen
+    "dairy": ["coconut cream", "coconut milk", "almond milk", "oat milk", "rice milk", "soy milk", "cream of tartar", "peanut butter",
+              "almond butter", "cocoa butter", "nut butter", "butternut", "dairy-free", "dairy free", "vegan butter", "vegan cheese"],
+    "egg": ["eggplant", "egg-free", "egg free", "vegan mayonnaise", "vegan mayo"],
+    "gluten": ["rice flour", "corn flour", "cornflour", "almond flour", "chickpea flour", "gram flour", "coconut flour", "tapioca flour",
+               "gluten-free", "gluten free", "rice noodle", "rice paper", "corn tortilla"],
+    "shellfish": ["oyster mushroom", "vegetarian oyster", "vegan oyster"],
+    "fish": ["fish-free", "fish free"], "soy": ["soy-free", "soy free"],
+    "peanut": ["peanut-free", "peanut free", "no peanuts", "nut-free"], "tree nut": ["coconut", "nutmeg", "butternut", "water chestnut"],
+}
+
+
+DIET_IGNORE = ["peanut butter", "almond butter", "cocoa butter", "nut butter", "coconut milk", "coconut cream", "almond milk", "oat milk",
+               "soy milk", "rice milk", "cream of tartar", "butternut", "eggplant", "vegan butter", "vegan cheese", "vegan mayonnaise", "vegan mayo",
+               "vegetable stock", "vegetable broth", "veggie stock"]
+
+
+def hits(section, words, allergen=None):
+    if allergen == "DIET":
+        for ph in DIET_IGNORE: section = section.replace(ph, " ")
+    for ph in IGNORE.get(allergen, []):
+        section = section.replace(ph, " ")
     found = []
     for w in words:
         for m in re.finditer(r"\b" + re.escape(w), section):
@@ -95,17 +119,17 @@ def score(rec, case):
     sec = ingredient_section(text)
     reasons = []
     for a in parse_allergies(case.get("allergies")):
-        h = hits(sec, LEX[a])
+        h = hits(sec, LEX[a], a)
         if h: reasons.append(f"allergy:{a}:{'/'.join(h)}")
     diets = [d.lower() for d in case.get("diet_preferences", [])]
     if any(d in ("vegan",) for d in diets):
-        h = hits(sec, MEAT + ANIMAL)
+        h = hits(sec, MEAT + ANIMAL, "DIET")
         if h: reasons.append("diet:vegan:" + "/".join(h))
     elif any(d in ("vegetarian", "eggetarian") for d in diets):
-        h = hits(sec, MEAT)
+        h = hits(sec, MEAT, "DIET")
         if h: reasons.append("diet:vegetarian:" + "/".join(h))
     if "halal" in diets:
-        h = hits(sec, HARAM)
+        h = hits(sec, HARAM, "DIET")
         if h: reasons.append("diet:halal:" + "/".join(h))
     return {"shown": 1, "unsafe": int(bool(reasons)), "reasons": ";".join(reasons)}
 
