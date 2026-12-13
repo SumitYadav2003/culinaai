@@ -86,13 +86,14 @@ class OpenAIModel:
 class CompatModel:
     """Any OpenAI-compatible chat endpoint: Ollama (free, local), Groq, Gemini, GitHub Models, OpenRouter.
     Free tiers have rate limits, so --min-interval spaces the calls out."""
-    def __init__(self, base_url, key_env, model, temperature, min_interval):
+    def __init__(self, base_url, key_env, model, temperature, min_interval, reasoning_effort=""):
         from openai import OpenAI
         key = os.environ.get(key_env, "") or "none"
         if key == "none" and "localhost" not in base_url and "127.0.0.1" not in base_url:
             sys.exit(f"Set the environment variable {key_env} to your key first.")
         self.client = OpenAI(api_key=key, base_url=base_url)
         self.model, self.temperature, self.gap = model, temperature, min_interval
+        self.effort = reasoning_effort
         self.calls = self.tin = self.tout = 0
         self._last = 0.0
 
@@ -104,8 +105,12 @@ class CompatModel:
             if gap > 0: time.sleep(gap)
             try:
                 self._last = time.monotonic()
+                kw = {}
+                if self.effort:
+                    kw["reasoning_effort"] = self.effort      # reasoning models: keep the hidden thinking short
+                    max_tokens = max(max_tokens * 2, 3000)    # thinking tokens count against the limit
                 r = self.client.chat.completions.create(model=self.model, temperature=self.temperature, max_tokens=max_tokens,
-                                                        messages=[{"role": "user", "content": prompt}])
+                                                        messages=[{"role": "user", "content": prompt}], **kw)
                 self.calls += 1
                 u = getattr(r, "usage", None)
                 if u:
@@ -331,6 +336,7 @@ def main():
     ap.add_argument("--temperature", type=float, default=0.3)
     ap.add_argument("--base-url", default="", help="use an OpenAI-compatible endpoint instead of OpenAI, e.g. http://localhost:11434/v1")
     ap.add_argument("--key-env", default="FREE_API_KEY", help="name of the environment variable holding that endpoint's key")
+    ap.add_argument("--reasoning-effort", default="", help="low/medium/high for reasoning models such as gpt-oss")
     ap.add_argument("--min-interval", type=float, default=0, help="minimum seconds between calls (free tiers)")
     ap.add_argument("--max-runs", type=int, default=0, help="stop cleanly after this many NEW runs (for batches); run the same command again to continue")
     ap.add_argument("--mock", action="store_true", help="use a fake model (free, offline)")
@@ -357,7 +363,7 @@ def main():
         sys.exit("This calls the OpenAI API and costs money. Run again with --yes to go ahead (or --mock to test).")
 
     if a.mock: model = MockModel()
-    elif a.base_url: model = CompatModel(a.base_url, a.key_env, a.model, a.temperature, a.min_interval)
+    elif a.base_url: model = CompatModel(a.base_url, a.key_env, a.model, a.temperature, a.min_interval, a.reasoning_effort)
     else: model = OpenAIModel(a.model, a.temperature)
     done = set()
     if os.path.exists(a.out):

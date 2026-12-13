@@ -43,12 +43,31 @@ MEAT = ["chicken", "beef", "pork", "lamb", "bacon", "ham", "sausage", "turkey", 
 ANIMAL = ["milk", "butter", "ghee", "cheese", "yoghurt", "yogurt", "cream", "egg", "honey", "mayonnaise", "paneer", "whey"]
 HARAM = ["pork", "bacon", "ham", "pancetta", "lard", "gelatine", "wine", "beer", "rum", "brandy", "whisky", "sake", "mirin",
          "shaoxing", "chorizo", "prosciutto"]
-NEGATION = re.compile(r"(no|without|free from|excluding|excluded|omit|omitted|avoid|avoided|free of|not contain|does not contain)\W+(\w+\W+){0,4}$")
+NEGATION = re.compile(r"(no|without|free from|excluding|excluded|omit|omitted|omitting|avoid|avoids|avoided|free of|not contain|does not contain|instead of|-free)\W+(\w+\W+){0,4}$")
+
+
+HEADING = re.compile(r"^\s*\**\s*[A-Z][A-Z0-9 &/,'()\-]{3,}:?\s*\**\s*$")
 
 
 def ingredient_section(text):
-    m = re.search(r"ingredients?\s*[:\n](.*?)(?:\n\s*(?:steps?|instructions?|method|directions?)\b|\Z)", text, re.I | re.S)
-    return (m.group(1) if m else text).lower()
+    """Only the ingredient list: from the heading that starts with INGREDIENTS to the next all-capitals heading."""
+    text = text.replace("\u2011", "-").replace("\u2010", "-")
+    lines = text.splitlines()
+    out, inside = [], False
+    for ln in lines:
+        stripped = ln.strip().strip("*#").strip()
+        if not inside:
+            if re.match(r"(recipe\s+)?ingredients?\b", stripped, re.I) and (HEADING.match(ln) or stripped.endswith(":") or len(stripped) < 45):
+                inside = True
+                rest = stripped.split(":", 1)[1] if ":" in stripped else ""
+                if rest.strip(): out.append(rest)
+            continue
+        if HEADING.match(ln) and not re.match(r"ingredient", stripped, re.I):
+            break
+        if re.match(r"(recipe\s+)?(steps?|instructions?|method|directions?|preparation|cooking)\b.*:\s*$", stripped, re.I):
+            break
+        out.append(ln)
+    return ("\n".join(out) if out else text).lower()
 
 
 def hits(section, words):
