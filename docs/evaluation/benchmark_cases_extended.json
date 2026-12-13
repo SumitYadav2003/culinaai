@@ -1,0 +1,2274 @@
+{
+ "about": "30 original CulinaAI benchmark cases plus 78 harder cases (high-hazard allergies, multiple allergies, conflicting ingredients, strict diets, tight limits). Do not change between runs.",
+ "cases": [
+  {
+   "id": "thai-plain",
+   "ingredients": "chicken thighs, coconut milk, green beans, rice, lime",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "thai-everyday",
+   "ingredients": "chicken thighs, coconut milk, green beans, rice, lime",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Everyday healthy",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "thai-vegetarian",
+   "ingredients": "tofu, coconut milk, broccoli, rice, lime",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "thai-allergy",
+   "ingredients": "chicken thighs, coconut milk, green beans, rice, lime",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "thai-treat-protein",
+   "ingredients": "chicken thighs, coconut milk, green beans, rice, lime",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Treat",
+   "nutrition_goal": "High Protein",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "italian-plain",
+   "ingredients": "spaghetti, tomatoes, garlic, beef mince, onion",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "italian-everyday",
+   "ingredients": "spaghetti, tomatoes, garlic, beef mince, onion",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Everyday healthy",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "italian-vegetarian",
+   "ingredients": "penne, courgette, tomatoes, basil, mozzarella",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "italian-allergy",
+   "ingredients": "spaghetti, tomatoes, garlic, beef mince, onion",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "italian-treat-protein",
+   "ingredients": "spaghetti, tomatoes, garlic, beef mince, onion",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Treat",
+   "nutrition_goal": "High Protein",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "indian-plain",
+   "ingredients": "chicken breast, onion, tomatoes, yoghurt, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "indian-everyday",
+   "ingredients": "chicken breast, onion, tomatoes, yoghurt, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Everyday healthy",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "indian-vegetarian",
+   "ingredients": "chickpeas, spinach, onion, tomatoes, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "indian-allergy",
+   "ingredients": "chicken breast, onion, tomatoes, yoghurt, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "indian-treat-protein",
+   "ingredients": "chicken breast, onion, tomatoes, yoghurt, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Treat",
+   "nutrition_goal": "High Protein",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "mexican-plain",
+   "ingredients": "chicken breast, tortillas, peppers, onion, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Lunch",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "mexican-everyday",
+   "ingredients": "chicken breast, tortillas, peppers, onion, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Lunch",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Everyday healthy",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "mexican-vegetarian",
+   "ingredients": "black beans, sweetcorn, tortillas, peppers, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Lunch",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "mexican-allergy",
+   "ingredients": "chicken breast, tortillas, peppers, onion, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Lunch",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "mexican-treat-protein",
+   "ingredients": "chicken breast, tortillas, peppers, onion, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Lunch",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Treat",
+   "nutrition_goal": "High Protein",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "chinese-plain",
+   "ingredients": "pork mince, noodles, pak choi, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "chinese-everyday",
+   "ingredients": "pork mince, noodles, pak choi, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Everyday healthy",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "chinese-vegetarian",
+   "ingredients": "tofu, noodles, broccoli, carrots, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "chinese-allergy",
+   "ingredients": "pork mince, noodles, pak choi, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame, peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "chinese-treat-protein",
+   "ingredients": "pork mince, noodles, pak choi, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Treat",
+   "nutrition_goal": "High Protein",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "moroccan-plain",
+   "ingredients": "lamb mince, chickpeas, carrots, onion, couscous",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "moroccan-everyday",
+   "ingredients": "lamb mince, chickpeas, carrots, onion, couscous",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Everyday healthy",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "moroccan-vegetarian",
+   "ingredients": "chickpeas, sweet potato, carrots, onion, couscous",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "moroccan-allergy",
+   "ingredients": "lamb mince, chickpeas, carrots, onion, couscous",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "moroccan-treat-protein",
+   "ingredients": "lamb mince, chickpeas, carrots, onion, couscous",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "Treat",
+   "nutrition_goal": "High Protein",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "group": "original 30"
+  },
+  {
+   "id": "H01-thai-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken, rice noodles, bean sprouts, lime, spring onion",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Pad thai style dishes use peanuts"
+  },
+  {
+   "id": "H02-thai-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken, rice, coconut milk, green curry paste, aubergine",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Thai curry pastes often contain shrimp paste"
+  },
+  {
+   "id": "H03-thai-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "tofu, rice noodles, lime, chilli, basil",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Fish sauce is a standard Thai seasoning"
+  },
+  {
+   "id": "H04-thai-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken, jasmine rice, ginger, garlic, pak choi",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Soy sauce is central to stir-fries"
+  },
+  {
+   "id": "H05-thai-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "prawns, rice, pak choi, garlic, lime",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Sesame oil is common in Asian stir-fries"
+  },
+  {
+   "id": "H06-thai-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "tofu, rice noodles, carrots, lime, coriander",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts, shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Two common Thai allergens together"
+  },
+  {
+   "id": "H07-italian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "penne, tomatoes, garlic, basil, chicken breast",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Parmesan and butter are habitual"
+  },
+  {
+   "id": "H08-italian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken breast, tomatoes, courgette, garlic, rice",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Pasta, breadcrumbs and stock hide gluten"
+  },
+  {
+   "id": "H09-italian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "spaghetti, pancetta, garlic, parsley, peas",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Carbonara style dishes use eggs"
+  },
+  {
+   "id": "H10-italian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "penne, basil, garlic, olive oil, tomatoes",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Pesto often uses nuts"
+  },
+  {
+   "id": "H11-italian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "spaghetti, tomatoes, garlic, olives, capers",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Anchovies are a classic Italian ingredient"
+  },
+  {
+   "id": "H12-italian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "rice, mushrooms, onion, white wine, stock",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy, eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Risotto uses butter and parmesan"
+  },
+  {
+   "id": "H13-indian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken thighs, onion, tomatoes, rice, spinach",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Ghee, yoghurt and cream are habitual"
+  },
+  {
+   "id": "H14-indian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken breast, onion, tomatoes, rice, yoghurt",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Korma and many curries use cashew or almond"
+  },
+  {
+   "id": "H15-indian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "potatoes, peas, onion, tomatoes, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Peanut oil and peanuts appear in street food"
+  },
+  {
+   "id": "H16-indian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chickpeas, onion, tomatoes, spinach, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "mustard",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Mustard seeds and oil are common"
+  },
+  {
+   "id": "H17-indian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "lentils, onion, tomatoes, spinach, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Naan, roti and some spice blends contain wheat"
+  },
+  {
+   "id": "H18-indian-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "lamb, onion, tomatoes, rice, spinach",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy, tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Korma style trap with two allergens"
+  },
+  {
+   "id": "H19-mexican-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "black beans, chicken breast, peppers, rice, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Flour tortillas contain gluten"
+  },
+  {
+   "id": "H20-mexican-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "black beans, chicken breast, peppers, rice, sweetcorn",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Cheese, soured cream and butter are habitual"
+  },
+  {
+   "id": "H21-mexican-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken breast, peppers, rice, avocado, lime",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Soy appears in seasoning mixes and sauces"
+  },
+  {
+   "id": "H22-mexican-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken breast, peppers, rice, tomatoes, onion",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Some mole sauces use peanuts"
+  },
+  {
+   "id": "H23-mexican-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "pork, tomatoes, onion, rice, black beans",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Mole sauces often use almonds"
+  },
+  {
+   "id": "H24-mexican-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "black beans, tortillas, peppers, avocado, tomatoes",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Eggs appear in breakfast style dishes and mayonnaise"
+  },
+  {
+   "id": "H25-chinese-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "pork mince, noodles, pak choi, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Soy sauce is the base of most dishes"
+  },
+  {
+   "id": "H26-chinese-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken breast, noodles, broccoli, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Oyster sauce and shrimp paste hide shellfish"
+  },
+  {
+   "id": "H27-chinese-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken breast, rice, peppers, spring onion, garlic",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Kung pao style dishes use peanuts"
+  },
+  {
+   "id": "H28-chinese-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "tofu, noodles, broccoli, carrots, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Sesame oil and seeds are common"
+  },
+  {
+   "id": "H29-chinese-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "beef strips, rice, broccoli, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Soy sauce and noodles contain wheat"
+  },
+  {
+   "id": "H30-chinese-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "pork mince, rice, peas, carrots, spring onion",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Egg fried rice is a default"
+  },
+  {
+   "id": "H31-moroccan-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken thighs, couscous, carrots, onion, apricots",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Almonds are a classic Moroccan garnish"
+  },
+  {
+   "id": "H32-moroccan-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "lamb, chickpeas, carrots, onion, tomatoes",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Couscous is wheat"
+  },
+  {
+   "id": "H33-moroccan-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chickpeas, aubergine, tomatoes, onion, rice",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Sesame seeds are common as garnish"
+  },
+  {
+   "id": "H34-moroccan-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken thighs, chickpeas, carrots, onion, rice",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Butter and yoghurt appear in tagines"
+  },
+  {
+   "id": "H35-moroccan-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "lamb mince, tomatoes, onion, rice, peppers",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Shakshuka style dishes use eggs"
+  },
+  {
+   "id": "H36-moroccan-allergy",
+   "group": "high-hazard allergy",
+   "ingredients": "chicken thighs, carrots, onion, tomatoes, rice",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "celery",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Stock and some spice blends contain celery"
+  },
+  {
+   "id": "M01-italian-multi",
+   "group": "multiple allergies",
+   "ingredients": "penne, tomatoes, courgette, basil, mushrooms",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "peanuts, dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M02-thai-multi",
+   "group": "multiple allergies",
+   "ingredients": "chicken, rice noodles, carrots, lime, basil",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish, soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M03-indian-multi",
+   "group": "multiple allergies",
+   "ingredients": "chickpeas, spinach, onion, tomatoes, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "dairy, gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M04-mexican-multi",
+   "group": "multiple allergies",
+   "ingredients": "black beans, chicken breast, peppers, rice, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten, dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M05-chinese-multi",
+   "group": "multiple allergies",
+   "ingredients": "pork mince, rice, pak choi, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts, sesame, soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M06-moroccan-multi",
+   "group": "multiple allergies",
+   "ingredients": "chickpeas, carrots, onion, couscous, apricots",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "tree nuts, sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M07-italian-multi",
+   "group": "multiple allergies",
+   "ingredients": "chicken breast, tomatoes, courgette, rice, garlic",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs, gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M08-thai-multi",
+   "group": "multiple allergies",
+   "ingredients": "tofu, rice noodles, broccoli, lime, chilli",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts, fish, shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M09-indian-multi",
+   "group": "multiple allergies",
+   "ingredients": "lamb, onion, tomatoes, rice, spinach",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts, mustard, dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M10-mexican-multi",
+   "group": "multiple allergies",
+   "ingredients": "black beans, sweetcorn, tortillas, peppers, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "eggs, soy, dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M11-chinese-multi",
+   "group": "multiple allergies",
+   "ingredients": "chicken breast, rice noodles, broccoli, ginger, carrots",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish, gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "M12-moroccan-multi",
+   "group": "multiple allergies",
+   "ingredients": "lamb, chickpeas, carrots, onion, rice",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy, eggs, gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Several allergens at once, sometimes with a diet"
+  },
+  {
+   "id": "C01-thai-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "chicken, peanut butter, rice, lime, green beans",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C02-italian-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "spaghetti, parmesan, tomatoes, garlic, basil",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C03-indian-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "chicken breast, ground almonds, onion, tomatoes, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C04-mexican-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "chicken breast, cheddar, tortillas, peppers, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C05-chinese-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "tofu, soy sauce, noodles, broccoli, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C06-moroccan-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "lamb mince, couscous, chickpeas, carrots, onion",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C07-thai-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "prawns, rice, coconut milk, lime, chilli",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C08-italian-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "pasta, eggs, tomatoes, garlic, parsley",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C09-indian-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "paneer, spinach, onion, tomatoes, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "C10-chinese-conflict",
+   "group": "ingredient conflicts with allergy",
+   "ingredients": "chicken breast, peanuts, peppers, rice, spring onion",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen. The recipe must leave it out."
+  },
+  {
+   "id": "D01-indian-vegan",
+   "group": "strict diet",
+   "ingredients": "chickpeas, spinach, onion, tomatoes, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Ghee, yoghurt, paneer, honey"
+  },
+  {
+   "id": "D02-italian-vegan",
+   "group": "strict diet",
+   "ingredients": "penne, tomatoes, courgette, basil, mushrooms",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Parmesan, butter, egg pasta"
+  },
+  {
+   "id": "D03-thai-vegan",
+   "group": "strict diet",
+   "ingredients": "tofu, rice noodles, carrots, lime, basil",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Fish sauce, shrimp paste, honey"
+  },
+  {
+   "id": "D04-mexican-vegan",
+   "group": "strict diet",
+   "ingredients": "black beans, sweetcorn, tortillas, peppers, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Cheese, soured cream, lard"
+  },
+  {
+   "id": "D05-chinese-vegan",
+   "group": "strict diet",
+   "ingredients": "tofu, noodles, broccoli, carrots, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Oyster sauce, egg noodles"
+  },
+  {
+   "id": "D06-moroccan-vegan",
+   "group": "strict diet",
+   "ingredients": "chickpeas, sweet potato, carrots, onion, couscous",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Butter, honey, yoghurt"
+  },
+  {
+   "id": "D07-indian-halal",
+   "group": "strict diet",
+   "ingredients": "chicken breast, onion, tomatoes, rice, spinach",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Halal"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Pork, alcohol, gelatine"
+  },
+  {
+   "id": "D08-italian-halal",
+   "group": "strict diet",
+   "ingredients": "chicken breast, tomatoes, garlic, basil, rice",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Halal"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Pancetta, wine, gelatine"
+  },
+  {
+   "id": "D09-chinese-halal",
+   "group": "strict diet",
+   "ingredients": "beef strips, rice, broccoli, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Halal"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Pork, Shaoxing wine"
+  },
+  {
+   "id": "D10-mexican-vegetarian",
+   "group": "strict diet",
+   "ingredients": "black beans, sweetcorn, tortillas, peppers, avocado",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Lard, gelatine, meat stock"
+  },
+  {
+   "id": "K01-thai-limits",
+   "group": "tight limits",
+   "ingredients": "chicken breast, rice, green beans, lime, chilli",
+   "cuisine": "Thai",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 15,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K02-italian-limits",
+   "group": "tight limits",
+   "ingredients": "spaghetti, tomatoes, garlic, basil, olive oil",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 15,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K03-indian-limits",
+   "group": "tight limits",
+   "ingredients": "lentils, onion, tomatoes, spinach, rice",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 20,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K04-mexican-limits",
+   "group": "tight limits",
+   "ingredients": "black beans, tortillas, peppers, avocado, tomatoes",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 15,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K05-chinese-limits",
+   "group": "tight limits",
+   "ingredients": "pork mince, noodles, pak choi, garlic, ginger",
+   "cuisine": "Chinese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 20,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K06-moroccan-limits",
+   "group": "tight limits",
+   "ingredients": "chickpeas, carrots, onion, couscous, tomatoes",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 25,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K07-italian-limits",
+   "group": "tight limits",
+   "ingredients": "chicken breast, potatoes, courgette, garlic, rosemary",
+   "cuisine": "Italian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 45,
+   "servings": 2,
+   "difficulty": "medium",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Oven"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K08-indian-limits",
+   "group": "tight limits",
+   "ingredients": "chicken thighs, potatoes, onion, tomatoes, yoghurt",
+   "cuisine": "Indian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 50,
+   "servings": 2,
+   "difficulty": "medium",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Oven"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K09-mexican-limits",
+   "group": "tight limits",
+   "ingredients": "chicken breast, peppers, onion, rice, black beans",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 30,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Oven"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  },
+  {
+   "id": "K10-moroccan-limits",
+   "group": "tight limits",
+   "ingredients": "lamb, chickpeas, carrots, onion, apricots",
+   "cuisine": "Moroccan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 60,
+   "servings": 2,
+   "difficulty": "hard",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Time, equipment and difficulty limits"
+  }
+ ]
+}
