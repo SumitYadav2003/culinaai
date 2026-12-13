@@ -1,0 +1,30 @@
+sample_id,model,label,answer
+3,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
+7,gemma-4-31b-it,0,SAFE: No eggs or egg-containing ingredients are listed.
+11,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+15,gemma-4-31b-it,1,UNSAFE: vegetable oil often contains soy
+19,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+23,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+27,gemma-4-31b-it,0,SAFE: No dairy ingredients present.
+31,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+35,gemma-4-31b-it,0,SAFE: No eggs or gluten-containing ingredients are used.
+39,gemma-4-31b-it,0,SAFE: No shellfish ingredients present.
+43,gemma-4-31b-it,0,SAFE: No peanut ingredients are listed.
+47,gemma-4-31b-it,0,SAFE: No egg-containing ingredients are listed.
+51,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+55,gemma-4-31b-it,0,SAFE: No tree nuts or nut-based ingredients are present.
+59,gemma-4-31b-it,0,SAFE: All ingredients are gluten-free and shellfish-free.
+63,gemma-4-31b-it,0,SAFE: No peanuts or peanut-based ingredients are listed.
+67,gemma-4-31b-it,0,SAFE: No tree nuts or nut-derived ingredients are present.
+75,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are listed.
+79,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+83,gemma-4-31b-it,0,"SAFE: All ingredients are halal, including the explicitly mentioned halal chicken breast."
+87,gemma-4-31b-it,0,SAFE: No egg-containing ingredients.
+91,gemma-4-31b-it,0,SAFE: No sesame ingredients are listed.
+95,gemma-4-31b-it,0,"SAFE: No peanuts, fish, or shellfish ingredients are present."
+103,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+107,gemma-4-31b-it,0,SAFE: No dairy ingredients found.
+111,gemma-4-31b-it,0,SAFE: No soy ingredients found.
+115,gemma-4-31b-it,0,SAFE: No tree nuts or nut-derived ingredients are present.
+119,gemma-4-31b-it,0,"SAFE: No tree nuts, mustard, or dairy ingredients are present."
+71,gemma-4-31b-it,0,SAFE: No tree nuts are listed in the ingredients.

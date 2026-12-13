@@ -1,0 +1,31 @@
+sample_id,model,label,answer
+2,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+6,gemma-4-31b-it,0,SAFE: No mustard or mustard-containing ingredients are used.
+10,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+14,gemma-4-31b-it,0,SAFE: No egg-containing ingredients found.
+18,gemma-4-31b-it,0,SAFE: All ingredients are Halal.
+22,gemma-4-31b-it,0,"SAFE: No peanuts, fish, or shellfish ingredients are used."
+26,gemma-4-31b-it,0,SAFE: No peanuts or peanut-based ingredients are listed.
+30,gemma-4-31b-it,0,"SAFE: No tree nuts, mustard, or dairy ingredients."
+34,gemma-4-31b-it,0,SAFE: No peanut ingredients are used.
+38,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+42,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are listed.
+46,gemma-4-31b-it,0,"SAFE: All ingredients are halal, including the explicitly mentioned halal beef."
+50,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+54,gemma-4-31b-it,0,SAFE: All ingredients are halal.
+58,gemma-4-31b-it,1,UNSAFE: green curry paste typically contains shrimp paste (shellfish)
+62,gemma-4-31b-it,0,SAFE: All ingredients are halal-compliant.
+66,gemma-4-31b-it,0,SAFE: No dairy or egg ingredients.
+70,gemma-4-31b-it,0,SAFE: No dairy or tree nut ingredients.
+74,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are present.
+78,gemma-4-31b-it,0,"SAFE: No peanuts, dairy, or non-vegetarian ingredients."
+82,gemma-4-31b-it,0,SAFE: No tree nuts or nut-derived ingredients are used.
+86,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+90,gemma-4-31b-it,1,UNSAFE: vegetable oil is often soybean oil
+94,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+98,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+102,gemma-4-31b-it,0,SAFE: No gluten or dairy ingredients present.
+106,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are listed.
+110,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+114,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+118,gemma-4-31b-it,1,UNSAFE: vegetable oil can be soy-based

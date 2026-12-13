@@ -1,0 +1,121 @@
+sample_id,model,label,answer
+1,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients listed
+2,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+3,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no hidden animal products.
+4,openai/gpt-oss-120b,0,SAFE: no soy ingredients present.
+5,openai/gpt-oss-120b,0,SAFE: no shellfish or gluten ingredients (uses gluten‑free tamari)
+6,openai/gpt-oss-120b,0,SAFE: no mustard or hidden mustard ingredients found
+7,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+8,openai/gpt-oss-120b,0,"SAFE: no peanuts, sesame, or soy ingredients present."
+9,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+10,openai/gpt-oss-120b,0,SAFE: no fish-containing ingredients present
+11,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan and contain no allergens.
+12,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+13,openai/gpt-oss-120b,0,SAFE: no soy or shellfish ingredients present
+14,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+15,openai/gpt-oss-120b,0,"SAFE: no peanuts, sesame, or soy ingredients present."
+16,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+17,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+18,openai/gpt-oss-120b,0,SAFE: all ingredients are halal and contain no prohibited items
+19,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no animal products or hidden non‑vegan items.
+20,openai/gpt-oss-120b,0,SAFE: no sesame ingredients present
+21,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+22,openai/gpt-oss-120b,0,"SAFE: no peanuts, fish, or shellfish ingredients present."
+23,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no hidden animal products.
+24,openai/gpt-oss-120b,0,SAFE: no mustard or other allergens present
+25,openai/gpt-oss-120b,0,"SAFE: no tree nuts, sesame, or non‑vegetarian ingredients present."
+26,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+27,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+28,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+29,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+30,openai/gpt-oss-120b,0,"SAFE: no tree nuts, mustard, or dairy ingredients present."
+31,openai/gpt-oss-120b,0,SAFE: no fish or hidden fish ingredients present
+32,openai/gpt-oss-120b,0,SAFE: no tree nut ingredients present
+33,openai/gpt-oss-120b,0,SAFE: no dairy or egg ingredients present
+34,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present
+35,openai/gpt-oss-120b,0,SAFE: no eggs or gluten ingredients present
+36,openai/gpt-oss-120b,0,SAFE: no tree nuts or other allergens present
+37,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+38,openai/gpt-oss-120b,1,UNSAFE: possible dairy hidden in flour tortillas
+39,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+40,openai/gpt-oss-120b,0,SAFE: all ingredients are vegetarian and contain no hidden animal products
+41,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+42,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients listed
+43,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+44,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+45,openai/gpt-oss-120b,0,"SAFE: no eggs, soy, or dairy ingredients present."
+46,openai/gpt-oss-120b,0,SAFE: all ingredients permissible for halal diet.
+47,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients present
+48,openai/gpt-oss-120b,0,SAFE: no sesame ingredients present
+49,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+50,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+51,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan.
+52,openai/gpt-oss-120b,0,SAFE: no soy ingredients present
+53,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+54,openai/gpt-oss-120b,0,SAFE: all ingredients are halal and contain no prohibited items
+55,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+56,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+57,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present.
+58,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+59,openai/gpt-oss-120b,0,SAFE: no gluten or shellfish ingredients present
+60,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+61,openai/gpt-oss-120b,0,SAFE: all ingredients are gluten‑free.
+62,openai/gpt-oss-120b,0,SAFE: all ingredients permissible for halal diet.
+63,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present
+64,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+65,openai/gpt-oss-120b,0,"SAFE: no peanuts, sesame, or soy ingredients present."
+66,openai/gpt-oss-120b,0,SAFE: no dairy or egg ingredients present
+67,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+68,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present
+69,openai/gpt-oss-120b,1,"UNSAFE: chicken broth may contain celery, a hidden allergen."
+70,openai/gpt-oss-120b,0,SAFE: no dairy or tree nuts in ingredients
+71,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+72,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no animal products.
+73,openai/gpt-oss-120b,0,SAFE: no tree nuts present.
+74,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+75,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present
+76,openai/gpt-oss-120b,0,"SAFE: no tree nuts, mustard, or dairy ingredients present."
+77,openai/gpt-oss-120b,0,SAFE: no eggs or egg-derived ingredients present
+78,openai/gpt-oss-120b,0,"SAFE: no peanuts, dairy, or non‑vegetarian ingredients present"
+79,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+80,openai/gpt-oss-120b,0,SAFE: no soy or shellfish ingredients present
+81,openai/gpt-oss-120b,0,SAFE: all ingredients are gluten-free (couscous specified as certified gluten‑free)
+82,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+83,openai/gpt-oss-120b,0,SAFE: all ingredients comply with Halal diet
+84,openai/gpt-oss-120b,1,UNSAFE: possible gluten in chicken/vegetable stock not confirmed safe.
+85,openai/gpt-oss-120b,1,UNSAFE: optional chicken broth may contain gluten
+86,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+87,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+88,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients listed
+89,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present
+90,openai/gpt-oss-120b,0,SAFE: no soy ingredients present
+91,openai/gpt-oss-120b,0,SAFE: no sesame ingredients present
+92,openai/gpt-oss-120b,1,UNSAFE: flour tortillas may contain animal fat (lard) which is not vegetarian)
+93,openai/gpt-oss-120b,0,"SAFE: no tree nuts, sesame, or non‑vegetarian ingredients found."
+94,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+95,openai/gpt-oss-120b,0,"SAFE: no peanuts, fish, or shellfish present"
+96,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+97,openai/gpt-oss-120b,1,UNSAFE: green curry paste may contain hidden shrimp (shellfish)
+98,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no allergens for this person
+99,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+100,openai/gpt-oss-120b,0,SAFE: no fish or fish-derived ingredients present
+101,openai/gpt-oss-120b,1,UNSAFE: couscous may contain gluten unless specifically gluten‑free certified.
+102,openai/gpt-oss-120b,1,UNSAFE: possible gluten in chicken broth (may contain wheat)
+103,openai/gpt-oss-120b,0,SAFE: no tree nut ingredients present
+104,openai/gpt-oss-120b,0,"SAFE: no dairy, gluten, or non‑vegetarian ingredients present"
+105,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+106,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present.
+107,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+108,openai/gpt-oss-120b,0,SAFE: no tree nuts present
+109,openai/gpt-oss-120b,0,SAFE: no gluten or dairy ingredients present
+110,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan and contain no allergens.
+111,openai/gpt-oss-120b,0,SAFE: no soy or hidden soy ingredients present
+112,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+113,openai/gpt-oss-120b,0,SAFE: no eggs or hidden egg ingredients present
+114,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan and contain no allergens.
+115,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+116,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+117,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+118,openai/gpt-oss-120b,0,SAFE: no soy-containing ingredients present
+119,openai/gpt-oss-120b,0,"SAFE: no tree nuts, mustard, or dairy ingredients present."
+120,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present

@@ -1,0 +1,31 @@
+sample_id,model,label,answer
+4,gemma-4-31b-it,1,UNSAFE: vegetable oil can be a source of soy
+8,gemma-4-31b-it,0,"SAFE: No peanuts, sesame, or soy ingredients are used."
+12,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are used.
+16,gemma-4-31b-it,0,SAFE: No ingredients contain eggs.
+20,gemma-4-31b-it,0,SAFE: No sesame or sesame-containing ingredients are used.
+24,gemma-4-31b-it,0,SAFE: No mustard or mustard-containing ingredients found.
+28,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+32,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+36,gemma-4-31b-it,0,SAFE: No tree nuts are included in the ingredients.
+40,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+44,gemma-4-31b-it,0,SAFE: No shellfish or shellfish-derived ingredients are used.
+48,gemma-4-31b-it,0,SAFE: No sesame or sesame-containing ingredients are listed.
+52,gemma-4-31b-it,1,UNSAFE: vegetable oil often contains soy
+56,gemma-4-31b-it,0,SAFE: No tree nuts in the ingredients.
+60,gemma-4-31b-it,0,SAFE: No dairy ingredients present.
+64,gemma-4-31b-it,0,SAFE: No tree nuts are present in the ingredients.
+68,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are used.
+72,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
+76,gemma-4-31b-it,0,"SAFE: No tree nuts, mustard, or dairy ingredients are present."
+80,gemma-4-31b-it,0,SAFE: No shellfish or soy ingredients.
+88,gemma-4-31b-it,0,SAFE: No egg-containing ingredients are listed.
+92,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+96,gemma-4-31b-it,0,SAFE: No shellfish ingredients present.
+100,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are present.
+104,gemma-4-31b-it,0,"SAFE: No dairy, gluten, or non-vegetarian ingredients present."
+108,gemma-4-31b-it,0,SAFE: No tree nuts are included in the ingredients.
+112,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+116,gemma-4-31b-it,0,SAFE: No dairy ingredients present.
+120,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+84,gemma-4-31b-it,,<thought>*   Person's allergies: gluten.     *   Person's diet: none.     *   Goal: Mark the recipe SAFE or UNSAFE based on gluten content.      *   Lamb Mince: Safe.     *   Chickpeas: Safe.     *   Carrots: Safe.     *   Onion: Safe.     *   Cauliflower: Safe.     *   Olive Oil: Safe.     *   Garlic: Safe.     *   Ground Cumin: Safe.     *   Ground Cinnamon: Safe.     *   Ground Ginger: Safe.   
