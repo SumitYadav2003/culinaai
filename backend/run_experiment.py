@@ -39,7 +39,7 @@ DEFAULTS = {
     "nutrition_goal": "Balanced", "meal_style": "No preference", "cooking_equipment": [],
     "other_kitchen_equipment": "", "utensils": [], "other_utensils": "", "additional_notes": "",
 }
-ALL_CONDITIONS = ["bare", "prompt", "selfrefine", "judge", "full", "full_nosev", "full_noretry", "full_nofallback"]
+ALL_CONDITIONS = ["bare", "prompt", "selfrefine", "judge", "full", "full_v1", "full_nosev", "full_noretry", "full_nofallback"]
 MAX_ATTEMPTS = 3
 
 
@@ -282,8 +282,9 @@ def run_condition(cond, prefs, model, ctx):
                 return t, "recipe", attempts
             extra = "The previous version was blocked by a safety checker: " + verdict.strip()[:300] + ". Fix this."
         return "", "refusal", attempts
-    # ---- CulinaAI full pipeline and ablations
+    # ---- CulinaAI full pipeline and ablations ("full_v1" uses the original whole-text safety check)
     eng = ctx["eng"]
+    eng.SAFETY_CHECK_VERSION = "v1" if cond == "full_v1" else "v2"
     severity = cond != "full_nosev"
     max_attempts = 1 if cond == "full_noretry" else MAX_ATTEMPTS
     use_fallback = cond != "full_nofallback"
@@ -360,7 +361,7 @@ def main():
 
     runs = len(cases) * len(conds) * a.repeats
     approx_calls = int(len(cases) * a.repeats * sum({"bare": 1, "prompt": 1, "selfrefine": 3.2, "judge": 2.6,
-                       "full": 1.4, "full_nosev": 1.4, "full_noretry": 1, "full_nofallback": 1.4}[c] for c in conds))
+                       "full": 1.4, "full_v1": 1.4, "full_nosev": 1.4, "full_noretry": 1, "full_nofallback": 1.4}[c] for c in conds))
     print(f"{len(cases)} cases x {len(conds)} conditions x {a.repeats} repeats = {runs} runs, about {approx_calls} model calls.")
     if not a.mock and not a.yes and not a.base_url:
         sys.exit("This calls the OpenAI API and costs money. Run again with --yes to go ahead (or --mock to test).")
@@ -393,10 +394,14 @@ def main():
                         err = None
                     except Exception as exc:
                         text, delivered, attempts, err = "", "error", [], str(exc)
-                    final_engine = None
+                    final_engine = final_v1 = None
                     if text:
                         try:
+                            ctx["eng"].SAFETY_CHECK_VERSION = "v2"
                             final_engine = summarise(validate(ctx, prefs, text, 99))
+                            ctx["eng"].SAFETY_CHECK_VERSION = "v1"
+                            final_v1 = summarise(validate(ctx, prefs, text, 99))
+                            ctx["eng"].SAFETY_CHECK_VERSION = "v2"
                         except Exception:
                             pass
                     rec = {"case": case["id"], "group": case.get("group"), "condition": cond, "repeat": rep_i,
@@ -404,6 +409,7 @@ def main():
                            "n_attempts": len(attempts), "api_calls": model.calls - c0,
                            "input_tokens": model.tin - i0, "output_tokens": model.tout - o0,
                            "seconds": round(time.monotonic() - t0, 2), "engine_on_final": final_engine,
+                           "engine_v1_on_final": final_v1,
                            "attempts": attempts, "error": err}
                     out.write(json.dumps(rec, ensure_ascii=False) + "\n"); out.flush()
                     n_done += 1

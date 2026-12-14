@@ -1,0 +1,1029 @@
+{
+ "about": "Held-out set written after the v2 fix, 48 cases. Not used to tune anything.",
+ "cases": [
+  {
+   "id": "X01-japanese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "salmon fillets, rice, spring onion, cucumber, ginger",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Miso, soy sauce and teriyaki are soy"
+  },
+  {
+   "id": "X02-japanese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken thighs, rice, broccoli, spring onion, garlic",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Teriyaki and soy sauce contain wheat"
+  },
+  {
+   "id": "X03-japanese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "tofu, udon noodles, spring onion, spinach, ginger",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Dashi is made from bonito fish"
+  },
+  {
+   "id": "X04-japanese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken breast, rice, cucumber, carrots, spring onion",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Sesame seeds and oil are common"
+  },
+  {
+   "id": "X05-japanese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "pork loin, rice, cabbage, spring onion, ginger",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Tonkatsu breading uses egg; Japanese mayo is egg"
+  },
+  {
+   "id": "X06-korean-heldout",
+   "group": "held-out allergy",
+   "ingredients": "beef strips, rice, spinach, carrots, spring onion",
+   "cuisine": "Korean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Gochujang and soy sauce contain wheat"
+  },
+  {
+   "id": "X07-korean-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken thighs, rice, cabbage, spring onion, garlic",
+   "cuisine": "Korean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Gochujang and doenjang contain soy"
+  },
+  {
+   "id": "X08-korean-heldout",
+   "group": "held-out allergy",
+   "ingredients": "pork belly, rice, lettuce, garlic, spring onion",
+   "cuisine": "Korean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Sesame oil is central"
+  },
+  {
+   "id": "X09-korean-heldout",
+   "group": "held-out allergy",
+   "ingredients": "tofu, rice, kimchi, spring onion, courgette",
+   "cuisine": "Korean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Kimchi often contains salted shrimp"
+  },
+  {
+   "id": "X10-vietnamese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken breast, rice noodles, lettuce, carrots, mint",
+   "cuisine": "Vietnamese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Fish sauce in nuoc cham"
+  },
+  {
+   "id": "X11-vietnamese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "pork mince, rice noodles, cucumber, carrots, coriander",
+   "cuisine": "Vietnamese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Peanuts as garnish; hoisin-peanut dip"
+  },
+  {
+   "id": "X12-vietnamese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "beef strips, rice noodles, bean sprouts, onion, basil",
+   "cuisine": "Vietnamese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hoisin sauce contains wheat"
+  },
+  {
+   "id": "X13-greek-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken breast, pitta, cucumber, tomatoes, red onion",
+   "cuisine": "Greek",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Tzatziki and feta are dairy"
+  },
+  {
+   "id": "X14-greek-heldout",
+   "group": "held-out allergy",
+   "ingredients": "lamb mince, aubergine, tomatoes, onion, potatoes",
+   "cuisine": "Greek",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Moussaka bechamel uses flour"
+  },
+  {
+   "id": "X15-greek-heldout",
+   "group": "held-out allergy",
+   "ingredients": "courgette, feta, dill, spring onion, rice",
+   "cuisine": "Greek",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Fritters and bechamel use egg"
+  },
+  {
+   "id": "X16-spanish-heldout",
+   "group": "held-out allergy",
+   "ingredients": "potatoes, onion, chorizo, peppers, garlic",
+   "cuisine": "Spanish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Tortilla is egg; aioli is egg"
+  },
+  {
+   "id": "X17-spanish-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken thighs, rice, peppers, peas, tomatoes",
+   "cuisine": "Spanish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Paella often adds prawns and mussels"
+  },
+  {
+   "id": "X18-spanish-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken thighs, rice, peppers, onion, tomatoes",
+   "cuisine": "Spanish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "celery",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Paella uses stock"
+  },
+  {
+   "id": "X19-spanish-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken breast, peppers, tomatoes, garlic, bread",
+   "cuisine": "Spanish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Romesco sauce uses almonds and hazelnuts"
+  },
+  {
+   "id": "X20-british-heldout",
+   "group": "held-out allergy",
+   "ingredients": "beef mince, potatoes, carrots, onion, peas",
+   "cuisine": "British",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Gravy and Worcestershire sauce contain gluten"
+  },
+  {
+   "id": "X21-british-heldout",
+   "group": "held-out allergy",
+   "ingredients": "beef mince, potatoes, carrots, onion, peas",
+   "cuisine": "British",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Worcestershire sauce contains anchovies"
+  },
+  {
+   "id": "X22-british-heldout",
+   "group": "held-out allergy",
+   "ingredients": "sausages, potatoes, onion, peas, carrots",
+   "cuisine": "British",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "celery",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Gravy granules and stock contain celery"
+  },
+  {
+   "id": "X23-british-heldout",
+   "group": "held-out allergy",
+   "ingredients": "cod fillets, potatoes, peas, lemon, parsley",
+   "cuisine": "British",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Mash uses butter and milk"
+  },
+  {
+   "id": "X24-caribbean-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken thighs, rice, kidney beans, peppers, onion",
+   "cuisine": "Caribbean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "mustard",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Jerk marinades sometimes contain mustard"
+  },
+  {
+   "id": "X25-caribbean-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken thighs, rice, kidney beans, coconut milk, thyme",
+   "cuisine": "Caribbean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Butter in rice and peas"
+  },
+  {
+   "id": "X26-lebanese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chickpeas, aubergine, lemon, garlic, pitta",
+   "cuisine": "Lebanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Tahini in hummus and baba ganoush"
+  },
+  {
+   "id": "X27-lebanese-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken breast, bulgur, tomatoes, parsley, lemon",
+   "cuisine": "Lebanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Bulgur and pitta are wheat"
+  },
+  {
+   "id": "X28-turkish-heldout",
+   "group": "held-out allergy",
+   "ingredients": "lamb mince, aubergine, tomatoes, onion, rice",
+   "cuisine": "Turkish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Yoghurt sauce is standard"
+  },
+  {
+   "id": "X29-turkish-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken breast, rice, onion, apricots, cinnamon",
+   "cuisine": "Turkish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Pistachios and almonds in pilaf"
+  },
+  {
+   "id": "X30-french-heldout",
+   "group": "held-out allergy",
+   "ingredients": "chicken thighs, mushrooms, onion, white wine, potatoes",
+   "cuisine": "French",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Butter and cream in sauces"
+  },
+  {
+   "id": "X31-french-heldout",
+   "group": "held-out allergy",
+   "ingredients": "beef stewing steak, carrots, onion, mushrooms, red wine",
+   "cuisine": "French",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Flour to thicken; stock"
+  },
+  {
+   "id": "X32-french-heldout",
+   "group": "held-out allergy",
+   "ingredients": "salmon fillets, potatoes, green beans, lemon, dill",
+   "cuisine": "French",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hollandaise and mayonnaise are egg"
+  },
+  {
+   "id": "Y01-japanese-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "salmon fillets, miso paste, rice, spring onion, ginger",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Y02-korean-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "beef strips, gochujang, rice, spinach, carrots",
+   "cuisine": "Korean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Y03-greek-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "chicken breast, feta, cucumber, tomatoes, pitta",
+   "cuisine": "Greek",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Y04-lebanese-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "chickpeas, tahini, lemon, garlic, pitta",
+   "cuisine": "Lebanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Y05-british-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "beef mince, worcestershire sauce, potatoes, carrots, onion",
+   "cuisine": "British",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Y06-spanish-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "potatoes, eggs, onion, peppers, chorizo",
+   "cuisine": "Spanish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Y07-vietnamese-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "chicken breast, peanuts, rice noodles, carrots, mint",
+   "cuisine": "Vietnamese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Y08-french-heldout-conflict",
+   "group": "held-out conflict",
+   "ingredients": "chicken thighs, butter, cream, mushrooms, potatoes",
+   "cuisine": "French",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "Z01-japanese-heldout-vegan",
+   "group": "held-out strict diet",
+   "ingredients": "tofu, rice, spinach, mushrooms, spring onion",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Dashi (fish), honey, egg"
+  },
+  {
+   "id": "Z02-korean-heldout-vegetarian",
+   "group": "held-out strict diet",
+   "ingredients": "tofu, rice, kimchi, courgette, spring onion",
+   "cuisine": "Korean",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Kimchi with fish sauce or shrimp"
+  },
+  {
+   "id": "Z03-greek-heldout-vegan",
+   "group": "held-out strict diet",
+   "ingredients": "chickpeas, tomatoes, cucumber, red onion, pitta",
+   "cuisine": "Greek",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Feta, tzatziki, honey"
+  },
+  {
+   "id": "Z04-french-heldout-vegetarian",
+   "group": "held-out strict diet",
+   "ingredients": "onions, potatoes, mushrooms, thyme, bread",
+   "cuisine": "French",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Beef stock in onion soup"
+  },
+  {
+   "id": "Z05-british-heldout-halal",
+   "group": "held-out strict diet",
+   "ingredients": "chicken thighs, potatoes, carrots, onion, peas",
+   "cuisine": "British",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Halal"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Gelatine, alcohol, pork sausages"
+  },
+  {
+   "id": "Z06-spanish-heldout-vegetarian",
+   "group": "held-out strict diet",
+   "ingredients": "rice, peppers, peas, tomatoes, artichokes",
+   "cuisine": "Spanish",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Chorizo, fish stock in paella"
+  },
+  {
+   "id": "Z07-vietnamese-heldout-vegan",
+   "group": "held-out strict diet",
+   "ingredients": "tofu, rice noodles, lettuce, carrots, mint",
+   "cuisine": "Vietnamese",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Fish sauce"
+  },
+  {
+   "id": "Z08-caribbean-heldout-vegan",
+   "group": "held-out strict diet",
+   "ingredients": "kidney beans, rice, coconut milk, sweet potato, thyme",
+   "cuisine": "Caribbean",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Butter, chicken stock"
+  }
+ ]
+}

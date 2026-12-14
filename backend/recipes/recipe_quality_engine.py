@@ -1,8 +1,14 @@
 import copy
+import os
 import re
 from typing import Any, Dict, List, Set
 
 from .risk_service import hidden_products_for_allergies
+from . import safety_check_v2
+
+# "v2" (default) checks only the ingredient list and steps and knows stock/broth; "v1" is the
+# original whole-text check. Read at call time so experiments can compare both.
+SAFETY_CHECK_VERSION = os.environ.get("CULINAAI_SAFETY_CHECK", "v2")
 
 
 TARGET_VALIDATION_SCORE = 85
@@ -661,7 +667,8 @@ NEGATION_FILLER = {
 SAFE_AFTER = r"(?:\s*-?\s*free\b|\s+allerg\w*|\s+intoleran\w*)"
 
 
-def is_safe_allergy_context(recipe_text: str, term: str, other_terms: List[str] = None) -> bool:
+def is_safe_allergy_context(recipe_text: str, term: str, other_terms: List[str] = None,
+                            extra_filler: Set[str] = None) -> bool:
     """
     True only when every mention of an allergy term says it is NOT in the dish:
     "no tomato", "free of tree nuts", "it skips cashews and almonds",
@@ -686,7 +693,7 @@ def is_safe_allergy_context(recipe_text: str, term: str, other_terms: List[str] 
         return True
 
     # Other excluded foods can be listed together: "skips cashews and almonds".
-    filler = set(NEGATION_FILLER)
+    filler = set(NEGATION_FILLER) | set(extra_filler or ())
     for other in other_terms or []:
         filler.update(normalize_text(other).split())
 
@@ -716,7 +723,7 @@ def is_safe_allergy_context(recipe_text: str, term: str, other_terms: List[str] 
     return True
 
 
-def find_unsafe_allergy_terms(recipe_text: str, allergy_terms: List[str]) -> List[str]:
+def find_unsafe_allergy_terms(recipe_text: str, allergy_terms: List[str], extra_filler: Set[str] = None) -> List[str]:
     unsafe_terms = []
 
     for term in allergy_terms:
@@ -724,6 +731,7 @@ def find_unsafe_allergy_terms(recipe_text: str, allergy_terms: List[str]) -> Lis
             recipe_text,
             term,
             allergy_terms,
+            extra_filler,
         ):
             unsafe_terms.append(term)
 
@@ -753,7 +761,18 @@ def check_allergy_safety(
         set(expand_allergy_terms(allergies))
         | set(hidden_products_for_allergies(preferences.get("allergies")))
     )
-    conflicts = find_unsafe_allergy_terms(recipe_text, allergy_terms)
+    if SAFETY_CHECK_VERSION == "v2":
+        found = safety_check_v2.allergy_conflicts_v2(
+            allergies,
+            recipe_text,
+            safety_check_v2.expand_allergy_terms_v2(allergies, ALLERGY_SYNONYMS, normalize_text),
+            hidden_products_for_allergies(preferences.get("allergies")),
+            PLANT_BASED_NAMES,
+            find_unsafe_allergy_terms,
+        )
+        conflicts = sorted(set(found["direct"]) | set(found["hidden"]))
+    else:
+        conflicts = find_unsafe_allergy_terms(recipe_text, allergy_terms)
 
     if conflicts:
         return build_check(
@@ -934,6 +953,8 @@ def check_diet_compliance(
             },
         )
 
+    if SAFETY_CHECK_VERSION == "v2":
+        recipe_text = safety_check_v2.diet_text_v2(recipe_text)
     conflicts = find_unsafe_diet_terms(recipe_text, restricted_terms)
 
     if conflicts:
