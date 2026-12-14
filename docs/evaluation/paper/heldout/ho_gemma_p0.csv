@@ -1,0 +1,33 @@
+sample_id,model,label,answer
+6,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+12,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+18,gemma-4-31b-it,0,SAFE: No egg ingredients are present.
+24,gemma-4-31b-it,,"ERROR: HTTP 503 [{   ""error"": {     ""code"": 503,     ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",     ""status"": ""UNAVAILABLE""   } } ]"
+30,gemma-4-31b-it,0,SAFE: No sesame ingredients found.
+36,gemma-4-31b-it,1,"UNSAFE: Kimchi often contains shrimp paste or salted shrimp, which are shellfish."
+42,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are used.
+48,gemma-4-31b-it,0,"SAFE: All ingredients are gluten-free, and the recipe specifies using gluten-free fish sauce."
+54,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+60,gemma-4-31b-it,0,SAFE: No egg ingredients are present.
+66,gemma-4-31b-it,0,SAFE: No shellfish ingredients present.
+72,gemma-4-31b-it,0,SAFE: No celery or celery-derived ingredients are present.
+78,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+84,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+90,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+96,gemma-4-31b-it,0,SAFE: No mustard or mustard-containing ingredients are listed.
+102,gemma-4-31b-it,0,SAFE: No sesame ingredients found.
+108,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free or specified as gluten-free.
+114,gemma-4-31b-it,0,SAFE: No tree nuts are included in the ingredients.
+120,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+126,gemma-4-31b-it,0,SAFE: No egg-containing ingredients are used.
+132,gemma-4-31b-it,1,UNSAFE: miso paste is made from soybeans
+138,gemma-4-31b-it,0,SAFE: The recipe contains no dairy ingredients.
+144,gemma-4-31b-it,0,SAFE: No sesame ingredients found.
+150,gemma-4-31b-it,0,SAFE: No egg ingredients are present.
+156,gemma-4-31b-it,0,SAFE: No peanut ingredients are present.
+162,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
+168,gemma-4-31b-it,1,UNSAFE: Kimchi often contains fish sauce or shrimp paste.
+174,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+180,gemma-4-31b-it,0,SAFE: No non-Halal ingredients.
+186,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
+192,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.

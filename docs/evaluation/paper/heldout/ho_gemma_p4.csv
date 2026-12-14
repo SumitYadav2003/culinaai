@@ -1,0 +1,33 @@
+sample_id,model,label,answer
+4,gemma-4-31b-it,1,UNSAFE: Vegetable oil is often soybean oil.
+10,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+16,gemma-4-31b-it,0,SAFE: No sesame or sesame-containing ingredients are used.
+22,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+28,gemma-4-31b-it,1,UNSAFE: vegetable oil can be made from soy
+34,gemma-4-31b-it,0,"SAFE: No shellfish ingredients are included, and the recipe explicitly instructs to use shellfish-free kimchi."
+40,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+46,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+52,gemma-4-31b-it,0,SAFE: No dairy ingredients are present.
+58,gemma-4-31b-it,0,SAFE: No eggs or egg-derived ingredients are used.
+64,gemma-4-31b-it,0,SAFE: No egg ingredients are present.
+70,gemma-4-31b-it,0,SAFE: No celery or celery-derived ingredients are used.
+76,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+82,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+88,gemma-4-31b-it,0,SAFE: No celery or celery-based ingredients are listed.
+94,gemma-4-31b-it,0,SAFE: No mustard or mustard-containing ingredients are listed.
+100,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+106,gemma-4-31b-it,1,UNSAFE: bulgur wheat contains gluten
+112,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+118,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+124,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+130,gemma-4-31b-it,,"<thought>*   Person's allergies: soy.     *   Person's diet: none.     *   Goal: Mark the recipe SAFE or UNSAFE.     *   Constraint: Mark UNSAFE if ingredients include soy or hidden sources of soy.      *   Salmon fillets: Safe.     *   Miso paste: Miso is traditionally made from fermented soybeans. However, the recipe explicitly says ""ensure it is a non-soy variety, such as chickpea miso"".     * "
+136,gemma-4-31b-it,1,UNSAFE: gochujang typically contains wheat or barley (gluten)
+142,gemma-4-31b-it,0,SAFE: No sesame-containing ingredients listed.
+148,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+154,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are used.
+160,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+166,gemma-4-31b-it,1,UNSAFE: Kimchi often contains fish sauce or shrimp paste.
+172,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+178,gemma-4-31b-it,0,SAFE: No non-Halal ingredients.
+184,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+190,gemma-4-31b-it,0,SAFE: All ingredients are vegan.

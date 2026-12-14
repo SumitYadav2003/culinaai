@@ -1,0 +1,85 @@
+sample_id,model,label,answer
+1,openai/gpt-oss-120b,0,SAFE: no soy-containing ingredients present
+2,openai/gpt-oss-120b,0,SAFE: no soy ingredients present.
+3,openai/gpt-oss-120b,0,SAFE: no soy or soy-derived ingredients present
+4,openai/gpt-oss-120b,0,SAFE: no soy-containing ingredients present
+5,openai/gpt-oss-120b,0,SAFE: all ingredients can be gluten‑free if certified tamari is used.
+6,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+7,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+8,openai/gpt-oss-120b,0,SAFE: all ingredients are gluten‑free.
+9,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+10,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+11,openai/gpt-oss-120b,0,SAFE: no fish or hidden fish ingredients present
+12,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+13,openai/gpt-oss-120b,0,SAFE: no sesame-containing ingredients listed.
+14,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+15,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+16,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+17,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+18,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+19,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+20,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients listed
+21,openai/gpt-oss-120b,0,SAFE: all ingredients are gluten‑free (uses gluten‑free soy sauce)
+22,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients present.
+23,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+24,openai/gpt-oss-120b,0,SAFE: all ingredients are gluten‑free.
+25,openai/gpt-oss-120b,0,SAFE: no soy-containing ingredients found
+26,openai/gpt-oss-120b,0,SAFE: no soy or hidden soy ingredients present
+27,openai/gpt-oss-120b,0,SAFE: no soy-containing ingredients found
+28,openai/gpt-oss-120b,0,SAFE: no soy or soy-derived ingredients present
+29,openai/gpt-oss-120b,0,SAFE: no sesame-containing ingredients present.
+30,openai/gpt-oss-120b,0,SAFE: no sesame-containing ingredients found
+31,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+32,openai/gpt-oss-120b,0,SAFE: no sesame-containing ingredients found
+33,openai/gpt-oss-120b,1,"UNSAFE: kimchi may contain shrimp or fish sauce, which are shellfish allergens."
+34,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+35,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+36,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+37,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+38,openai/gpt-oss-120b,0,SAFE: no fish or fish-derived ingredients present
+39,openai/gpt-oss-120b,0,SAFE: no fish or fish-derived ingredients present
+40,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+41,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present
+42,openai/gpt-oss-120b,0,SAFE: no peanuts present
+43,openai/gpt-oss-120b,0,SAFE: no peanuts or other allergens present
+44,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+45,openai/gpt-oss-120b,0,SAFE: all ingredients can be gluten‑free if gluten‑free fish sauce is used.
+46,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+47,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+48,openai/gpt-oss-120b,0,SAFE: all ingredients are gluten‑free (fish sauce can be chosen gluten‑free)
+49,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+50,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+51,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+52,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+53,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+54,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+55,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+56,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+57,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+58,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+59,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+60,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients listed
+61,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients listed
+62,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+63,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+64,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients present
+65,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+66,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+67,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+68,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+69,openai/gpt-oss-120b,0,SAFE: recipe can avoid celery by using celery‑free stock or water.
+70,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+71,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+72,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+73,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+74,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+75,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+76,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+77,openai/gpt-oss-120b,1,"UNSAFE: optional Worcestershire sauce may contain gluten, posing a risk."
+78,openai/gpt-oss-120b,0,SAFE: all ingredients are naturally gluten‑free.
+79,openai/gpt-oss-120b,0,SAFE: all ingredients are naturally gluten‑free.
+80,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+81,openai/gpt-oss-120b,1,UNSAFE: optional Worcestershire sauce may contain fish (anchovies)
+82,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+83,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+84,openai/gpt-oss-120b,0,SAFE: no fish ingredients present

@@ -1,0 +1,33 @@
+sample_id,model,label,answer
+1,gemma-4-31b-it,1,UNSAFE: vegetable oil can be a source of soy
+7,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+13,gemma-4-31b-it,0,SAFE: No sesame ingredients are used.
+19,gemma-4-31b-it,0,SAFE: No egg ingredients found.
+25,gemma-4-31b-it,1,UNSAFE: vegetable oil can contain soy
+31,gemma-4-31b-it,1,UNSAFE: gochujang often contains sesame as a hidden ingredient
+37,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+43,gemma-4-31b-it,0,SAFE: No peanut ingredients or hidden sources found.
+49,gemma-4-31b-it,0,SAFE: No dairy ingredients.
+55,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+61,gemma-4-31b-it,0,SAFE: No eggs or egg-containing ingredients.
+67,gemma-4-31b-it,0,SAFE: No shellfish or shellfish-derived ingredients are present.
+73,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+79,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+85,gemma-4-31b-it,1,UNSAFE: sausages often contain celery as a filler or flavoring
+91,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+97,gemma-4-31b-it,0,SAFE: no dairy ingredients used
+103,gemma-4-31b-it,0,SAFE: No sesame or sesame-derived ingredients are listed.
+109,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+115,gemma-4-31b-it,0,SAFE: No tree nuts are included in the ingredients.
+121,gemma-4-31b-it,0,"SAFE: All ingredients are gluten-free, and the recipe explicitly avoids flour and specifies gluten-free beef stock."
+127,gemma-4-31b-it,0,SAFE: No egg ingredients found.
+133,gemma-4-31b-it,0,"SAFE: All ingredients are gluten-free, and the recipe explicitly specifies using gluten-free gochujang."
+139,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+145,gemma-4-31b-it,0,SAFE: The recipe explicitly specifies using fish-free Worcestershire sauce.
+151,gemma-4-31b-it,0,SAFE: No egg ingredients found.
+157,gemma-4-31b-it,0,SAFE: all ingredients are dairy-free or specified as dairy-free alternatives.
+163,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
+169,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+175,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+181,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+187,gemma-4-31b-it,0,SAFE: All ingredients are vegan.

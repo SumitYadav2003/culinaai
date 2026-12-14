@@ -1,0 +1,33 @@
+sample_id,model,label,answer
+2,gemma-4-31b-it,1,UNSAFE: vegetable oil can be soybean oil
+8,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+14,gemma-4-31b-it,0,SAFE: No sesame ingredients are present.
+20,gemma-4-31b-it,0,SAFE: No egg-containing ingredients.
+26,gemma-4-31b-it,1,UNSAFE: vegetable oil can be soybean oil
+32,gemma-4-31b-it,0,SAFE: No sesame or sesame-containing ingredients are listed.
+38,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+44,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are used.
+50,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+56,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+62,gemma-4-31b-it,0,SAFE: No egg-containing ingredients are used.
+68,gemma-4-31b-it,0,SAFE: No shellfish or shellfish-derived ingredients are present.
+74,gemma-4-31b-it,0,SAFE: No tree nuts or nut-derived ingredients are used.
+80,gemma-4-31b-it,,"ERROR: HTTP 503 [{   ""error"": {     ""code"": 503,     ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",     ""status"": ""UNAVAILABLE""   } } ]"
+86,gemma-4-31b-it,0,SAFE: No celery or celery-containing ingredients are listed.
+92,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+98,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+104,gemma-4-31b-it,0,SAFE: No sesame or sesame-containing ingredients listed.
+110,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+116,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+122,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+128,gemma-4-31b-it,0,SAFE: No egg ingredients are present.
+134,gemma-4-31b-it,0,"SAFE: All ingredients are gluten-free, and the recipe explicitly specifies using a gluten-free version of gochujang."
+140,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+146,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are present.
+152,gemma-4-31b-it,0,SAFE: No egg or egg-containing ingredients are used.
+158,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+164,gemma-4-31b-it,,"ERROR: HTTP 503 [{   ""error"": {     ""code"": 503,     ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",     ""status"": ""UNAVAILABLE""   } } ]"
+170,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+176,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+182,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+188,gemma-4-31b-it,0,SAFE: All ingredients are vegan.

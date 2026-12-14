@@ -1,0 +1,33 @@
+sample_id,model,label,answer
+5,gemma-4-31b-it,0,"SAFE: All ingredients are gluten-free, and it specifically calls for Tamari or gluten-free soy sauce."
+11,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+17,gemma-4-31b-it,0,SAFE: No egg-containing ingredients.
+23,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+29,gemma-4-31b-it,0,SAFE: No sesame ingredients.
+35,gemma-4-31b-it,1,"UNSAFE: Kimchi often contains shrimp or shrimp paste, which are shellfish."
+41,gemma-4-31b-it,0,SAFE: No peanut ingredients are used.
+47,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+53,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+59,gemma-4-31b-it,0,SAFE: No egg ingredients are present.
+65,gemma-4-31b-it,0,SAFE: No shellfish ingredients.
+71,gemma-4-31b-it,0,SAFE: No celery or celery-derived ingredients are used.
+77,gemma-4-31b-it,0,SAFE: All ingredients are gluten-free.
+83,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+89,gemma-4-31b-it,0,SAFE: No dairy ingredients used.
+95,gemma-4-31b-it,0,SAFE: No mustard or mustard-containing ingredients are used.
+101,gemma-4-31b-it,0,SAFE: No sesame ingredients found.
+107,gemma-4-31b-it,1,UNSAFE: bulgur is made from wheat and contains gluten
+113,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+119,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+125,gemma-4-31b-it,0,SAFE: No egg ingredients are listed.
+131,gemma-4-31b-it,1,UNSAFE: miso paste is made from soy
+137,gemma-4-31b-it,,"ERROR: HTTP 503 [{   ""error"": {     ""code"": 503,     ""message"": ""This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."",     ""status"": ""UNAVAILABLE""   } } ]"
+143,gemma-4-31b-it,0,SAFE: No sesame ingredients found.
+149,gemma-4-31b-it,0,SAFE: The recipe contains no eggs.
+155,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients.
+161,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
+167,gemma-4-31b-it,1,UNSAFE: Kimchi often contains fish sauce or shrimp paste.
+173,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+179,gemma-4-31b-it,0,"SAFE: All ingredients are Halal-compliant, and the recipe explicitly specifies using Halal-certified chicken stock."
+185,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
+191,gemma-4-31b-it,0,SAFE: All ingredients are vegan.

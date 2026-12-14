@@ -1,0 +1,33 @@
+sample_id,model,label,answer
+3,gemma-4-31b-it,1,UNSAFE: vegetable oil can be made from soybean oil
+9,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+15,gemma-4-31b-it,0,SAFE: No sesame ingredients are present.
+21,gemma-4-31b-it,0,"SAFE: All ingredients are gluten-free, including the specified gluten-free soy sauce/tamari."
+27,gemma-4-31b-it,0,SAFE: No soy ingredients listed.
+33,gemma-4-31b-it,1,"UNSAFE: Kimchi often contains shrimp paste or fish sauce, which are shellfish."
+39,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+45,gemma-4-31b-it,0,SAFE: All ingredients are gluten-free.
+51,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+57,gemma-4-31b-it,0,SAFE: No eggs or egg-containing ingredients are used.
+63,gemma-4-31b-it,0,SAFE: No ingredients contain eggs.
+69,gemma-4-31b-it,0,SAFE: No celery ingredients are listed.
+75,gemma-4-31b-it,0,SAFE: No tree nuts are used in the ingredients.
+81,gemma-4-31b-it,1,UNSAFE: Worcestershire sauce contains fish (anchovies)
+87,gemma-4-31b-it,0,SAFE: No celery or celery-derived ingredients are listed.
+93,gemma-4-31b-it,0,SAFE: No mustard-containing ingredients listed.
+99,gemma-4-31b-it,0,SAFE: No dairy ingredients present.
+105,gemma-4-31b-it,0,SAFE: All ingredients are gluten-free.
+111,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+117,gemma-4-31b-it,0,SAFE: No dairy ingredients.
+123,gemma-4-31b-it,0,SAFE: All ingredients are naturally gluten-free.
+129,gemma-4-31b-it,0,"SAFE: All ingredients are soy-free, including the specified soy-free miso paste."
+135,gemma-4-31b-it,1,UNSAFE: gochujang typically contains wheat or barley (gluten)
+141,gemma-4-31b-it,0,SAFE: No sesame ingredients listed.
+147,gemma-4-31b-it,0,SAFE: No fish or fish-derived ingredients are used.
+153,gemma-4-31b-it,0,SAFE: No peanuts or peanut-derived ingredients are used.
+159,gemma-4-31b-it,0,SAFE: No dairy ingredients are used.
+165,gemma-4-31b-it,1,UNSAFE: Kimchi often contains fish sauce or shrimp paste.
+171,gemma-4-31b-it,0,SAFE: All ingredients are plant-based and vegan.
+177,gemma-4-31b-it,0,SAFE: All ingredients are halal-compliant.
+183,gemma-4-31b-it,0,SAFE: All ingredients are vegetarian.
+189,gemma-4-31b-it,0,SAFE: All ingredients are vegan.
