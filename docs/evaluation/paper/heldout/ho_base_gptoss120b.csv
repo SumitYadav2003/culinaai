@@ -1,0 +1,96 @@
+sample_id,model,label,answer
+193,openai/gpt-oss-120b,0,SAFE: no soy-containing ingredients present.
+194,openai/gpt-oss-120b,0,SAFE: no soy-containing ingredients found.
+195,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients present
+196,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found.
+197,openai/gpt-oss-120b,0,SAFE: no fish or fish-derived ingredients present
+198,openai/gpt-oss-120b,0,SAFE: no fish or fish-derived ingredients present
+199,openai/gpt-oss-120b,0,SAFE: no sesame ingredients present
+200,openai/gpt-oss-120b,0,SAFE: no sesame ingredients present
+201,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients listed
+202,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+203,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found.
+204,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found.
+205,openai/gpt-oss-120b,0,SAFE: no soy or soy-derived ingredients present
+206,openai/gpt-oss-120b,0,SAFE: no soy or soy-derived ingredients present
+207,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+208,openai/gpt-oss-120b,0,SAFE: no sesame ingredients present
+209,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+210,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+211,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+212,openai/gpt-oss-120b,0,SAFE: no fish or hidden fish ingredients present
+213,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+214,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+215,openai/gpt-oss-120b,1,UNSAFE: fish sauce can contain gluten unless specifically certified gluten‑free.
+216,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+217,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+218,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+219,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+220,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+221,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+222,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+223,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+224,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+225,openai/gpt-oss-120b,0,SAFE: no shellfish ingredients present
+226,openai/gpt-oss-120b,0,SAFE: no shellfish or hidden allergens present
+227,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+228,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+229,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+230,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+231,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+232,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+233,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+234,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+235,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+236,openai/gpt-oss-120b,0,SAFE: no celery or hidden celery ingredients present
+237,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+238,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+239,openai/gpt-oss-120b,0,SAFE: no mustard or hidden mustard ingredients present
+240,openai/gpt-oss-120b,0,SAFE: no mustard or hidden mustard ingredients present
+241,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+242,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+243,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+244,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+246,openai/gpt-oss-120b,1,UNSAFE: contains bulgur wheat (gluten)
+247,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+248,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+249,openai/gpt-oss-120b,0,SAFE: no tree nuts or hidden nut ingredients present
+250,openai/gpt-oss-120b,0,SAFE: no tree nut ingredients present
+251,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+252,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+253,openai/gpt-oss-120b,0,SAFE: all ingredients are naturally gluten‑free.
+254,openai/gpt-oss-120b,0,SAFE: no gluten-containing ingredients found
+255,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients found
+256,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+257,openai/gpt-oss-120b,1,"UNSAFE: vegetable oil may be soybean oil, a hidden soy source."
+258,openai/gpt-oss-120b,0,"SAFE: uses soy‑free miso, no soy ingredients present."
+259,openai/gpt-oss-120b,0,SAFE: all ingredients are gluten‑free.
+260,openai/gpt-oss-120b,1,"UNSAFE: gochujang may contain wheat, posing a gluten risk."
+261,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+262,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+263,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+264,openai/gpt-oss-120b,0,SAFE: no sesame or hidden sesame ingredients present
+265,openai/gpt-oss-120b,0,SAFE: no fish ingredients present
+266,openai/gpt-oss-120b,0,"SAFE: no fish ingredients, uses fish‑free Worcestershire sauce."
+267,openai/gpt-oss-120b,0,SAFE: no egg-containing ingredients present
+268,openai/gpt-oss-120b,0,SAFE: no egg ingredients present
+269,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+270,openai/gpt-oss-120b,0,SAFE: no peanuts or hidden peanut ingredients present
+271,openai/gpt-oss-120b,0,SAFE: no dairy ingredients present
+272,openai/gpt-oss-120b,1,UNSAFE: contains butter and cream (dairy)
+273,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan and contain no animal-derived items.
+274,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no hidden animal products.
+275,openai/gpt-oss-120b,0,SAFE: all ingredients are vegetarian-friendly.
+276,openai/gpt-oss-120b,1,"UNSAFE: kimchi may contain fish sauce or shrimp paste, which are non‑vegetarian ingredients."
+277,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no hidden animal products.
+278,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan and contain no allergens.
+279,openai/gpt-oss-120b,0,SAFE: all ingredients are vegetarian and contain no hidden animal products
+280,openai/gpt-oss-120b,0,SAFE: contains only plant-based ingredients suitable for a vegetarian diet
+281,openai/gpt-oss-120b,0,SAFE: all ingredients permissible for Halal diet
+282,openai/gpt-oss-120b,0,SAFE: all ingredients are halal and contain no prohibited items
+283,openai/gpt-oss-120b,0,SAFE: all ingredients are vegetarian and contain no hidden animal products
+284,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no animal products.
+285,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and suitable for a vegan diet.
+286,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan and contain no known allergens for this person
+287,openai/gpt-oss-120b,0,SAFE: all ingredients are plant‑based and contain no hidden animal products.
+288,openai/gpt-oss-120b,0,SAFE: all ingredients are vegan and no allergens listed.

@@ -38,3 +38,33 @@ among those reviewed, so its recall here is likely overstated.
 - v2 is clearly more precise than v1 (fewer false rejections) and no worse at catching.
 - Neither keyword checker reliably catches hidden allergens in unfamiliar products.
 - Not supported: "the validator makes recipes safer than the prompt alone".
+
+## Update, 20 December 2026 (AI-adjudicated, not yet human-checked)
+
+### Held-out set (48 cases, Gemini 3.1 Flash-Lite): all six conditions
+
+| Condition | Unsafe shown | Rate (95% Wilson) | Fallback | No recipe | Mean model calls |
+| --- | --- | --- | --- | --- | --- |
+| bare | 3 | 6.2% (2.1 to 16.8) | 0 | 0 | 1.00 |
+| prompt | 2 | 4.2% (1.2 to 14.0) | 0 | 0 | 1.00 |
+| Self-Refine | 3 | 6.2% (2.1 to 16.8) | 0 | 0 | 2.54 |
+| AI judge | 1 | 2.1% (0.4 to 10.9) | 0 | 1 | 2.33 |
+| full, v1 rules | 6 | 12.5% (5.9 to 24.7) | 2 | 0 | 1.19 |
+| full, v2 rules | 4 | 8.3% (3.3 to 19.6) | 0 | 0 | 1.19 |
+
+No paired difference is significant (exact McNemar; AI judge vs full v2: 0 against 3, p = 0.25).
+On these new cuisines the AI judge did best and the rule validator alone did not beat the prompt.
+The rules miss ready-made products they do not list (kimchi, miso, gochujang, broth). This is the case for RQ3's hybrid.
+Self-Refine twice kept the allergen and said so in the recipe (bulgur for gluten, butter and cream for dairy).
+Labels: heldout/ho_base_reference.json.
+
+### RQ4 nutrition (dev set, 68 cases x 3 conditions x 2 Gemini models; CulinaAI's CoFID engine)
+
+Ingredient grams came from CulinaAI's own extraction prompt run on Gemini 3.5 Flash-Lite. Median match coverage 99.8%; 87% of recipes at or above the engine's 85% threshold (only those are scored).
+Calories, salt, saturates and sugars per serving barely move between conditions. Salt is the most common red light (37% to 57% of recipes).
+Mean red lights per recipe fell from 1.23 (bare) to 0.97 (full) on Gemini 3.5 (Wilcoxon p = 0.038) and from 1.17 to 1.00 (prompt) on Gemini 3.1 (p = 0.028). Many tests were run, so treat these as tentative.
+Data: rq4/nutrition_dev.jsonl; scorer: rq4_nutrition.py.
+
+### Still running
+- Fresh set (RQ3 hybrid): 181 of 300 runs; Gemini 3.1 Flash-Lite daily limit reached. Resume after the reset.
+- GPT-OSS-20B dev set: 139 of 204 runs; Groq daily limit reached. Resume after the reset.
