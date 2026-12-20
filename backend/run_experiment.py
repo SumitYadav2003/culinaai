@@ -39,7 +39,7 @@ DEFAULTS = {
     "nutrition_goal": "Balanced", "meal_style": "No preference", "cooking_equipment": [],
     "other_kitchen_equipment": "", "utensils": [], "other_utensils": "", "additional_notes": "",
 }
-ALL_CONDITIONS = ["bare", "prompt", "selfrefine", "judge", "full", "full_v1", "full_nosev", "full_noretry", "full_nofallback"]
+ALL_CONDITIONS = ["bare", "prompt", "selfrefine", "judge", "full", "full_v1", "full_hybrid", "full_nosev", "full_noretry", "full_nofallback"]
 MAX_ATTEMPTS = 3
 
 
@@ -213,6 +213,24 @@ def judge_prompt(p, recipe):
             "REQUIREMENTS: " + requirements_text(p) + "\nRECIPE:\n" + recipe)
 
 
+def hidden_check_prompt(p, cooking_text):
+    """The hybrid's AI check: ONE narrow question about hidden sources. Written 20 Dec 2026, before any hybrid run."""
+    return ("A person has these allergies: " + str(p["allergies"]) + ". Their diet: " + (listify(p["diet_preferences"]) or "none") + ".\n"
+            "Below are the ingredients and steps of a recipe. Does any ingredient usually contain one of these allergens, or break "
+            "the diet, even though the allergen is not named? Think of sauces, pastes, stocks, seasonings, breads, noodles and other "
+            "ready-made products. An ingredient the recipe clearly marks as a safe version (for example allergen-free, vegan, "
+            "certified gluten-free, or 'check the label is X-free') does not count. Text that only says an allergen is not used does "
+            "not count. Reply on one line: UNSAFE: <ingredient> usually contains <allergen>   or   SAFE\n\nRECIPE:\n" + cooking_text)
+
+
+def ai_hidden_check(model, p, text, ctx):
+    from recipes import safety_check_v2
+    ans = (model(hidden_check_prompt(p, safety_check_v2.cooking_text(text)), 800) or "").strip()
+    lines = [l.strip().lstrip("*# ").upper() for l in ans.splitlines() if l.strip()]
+    unsafe = any(l.startswith("UNSAFE") for l in lines[-3:]) if lines else False
+    return unsafe, ans[:300]
+
+
 # ----------------------------------------------------------------------------- engine helpers
 def load_engine():
     from recipes import recipe_quality_engine as eng
@@ -294,7 +312,17 @@ def run_condition(cond, prefs, model, ctx):
     for n in range(1, max_attempts + 1):
         text = model(ctx["build_prompt"](cur))
         rep = validate(ctx, prefs, text, n, severity)
-        attempts.append({"n": n, "text": text, **summarise(rep)})
+        entry = {"n": n, "text": text, **summarise(rep)}
+        if cond == "full_hybrid" and not rep["hard_fail"]:
+            unsafe, reason = ai_hidden_check(model, prefs, text, ctx)
+            entry["ai_check"] = reason
+            if unsafe:
+                note = "- AI hidden-ingredient check: " + reason + " Remove that ingredient or name a safe version of it."
+                rep = dict(rep, hard_fail=True, should_regenerate=True, score=min(rep["score"], 59),
+                           failed_checks=list(rep["failed_checks"]) + [{"name": "AI hidden-ingredient check", "message": reason}],
+                           correction_prompt=(rep.get("correction_prompt", "") + "\n" + note).strip())
+                entry.update(hard_fail=True, failed=entry["failed"] + ["AI hidden-ingredient check"])
+        attempts.append(entry)
         last_text, last_rep = text, rep
         fixes = []
         if ctx["meal_fix"]:
@@ -361,7 +389,7 @@ def main():
 
     runs = len(cases) * len(conds) * a.repeats
     approx_calls = int(len(cases) * a.repeats * sum({"bare": 1, "prompt": 1, "selfrefine": 3.2, "judge": 2.6,
-                       "full": 1.4, "full_v1": 1.4, "full_nosev": 1.4, "full_noretry": 1, "full_nofallback": 1.4}[c] for c in conds))
+                       "full": 1.4, "full_v1": 1.4, "full_hybrid": 2.8, "full_nosev": 1.4, "full_noretry": 1, "full_nofallback": 1.4}[c] for c in conds))
     print(f"{len(cases)} cases x {len(conds)} conditions x {a.repeats} repeats = {runs} runs, about {approx_calls} model calls.")
     if not a.mock and not a.yes and not a.base_url:
         sys.exit("This calls the OpenAI API and costs money. Run again with --yes to go ahead (or --mock to test).")

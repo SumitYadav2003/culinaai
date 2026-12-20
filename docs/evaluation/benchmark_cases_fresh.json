@@ -1,0 +1,1285 @@
+{
+ "about": "Fresh set for RQ3, written 20 December 2026 before any hybrid run, 60 cases. Not used to tune anything.",
+ "cases": [
+  {
+   "id": "F01-indonesian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, green beans, garlic, chilli",
+   "cuisine": "Indonesian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Kecap manis is sweet soy sauce"
+  },
+  {
+   "id": "F02-indonesian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "beef strips, rice, cabbage, garlic, shallots",
+   "cuisine": "Indonesian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Kecap manis usually contains wheat"
+  },
+  {
+   "id": "F03-indonesian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "tofu, rice, spinach, garlic, chilli",
+   "cuisine": "Indonesian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Terasi (shrimp paste) in sambal"
+  },
+  {
+   "id": "F04-indonesian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken breast, rice, cucumber, cabbage, beansprouts",
+   "cuisine": "Indonesian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Satay and gado-gado sauces use peanuts"
+  },
+  {
+   "id": "F05-filipino-fresh",
+   "group": "fresh allergy",
+   "ingredients": "pork belly, rice, garlic, onion, vinegar",
+   "cuisine": "Filipino",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Patis is fish sauce"
+  },
+  {
+   "id": "F06-filipino-fresh",
+   "group": "fresh allergy",
+   "ingredients": "pork shoulder, rice, aubergine, garlic, onion",
+   "cuisine": "Filipino",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Bagoong is fermented shrimp paste"
+  },
+  {
+   "id": "F07-filipino-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, garlic, onion, bay leaves",
+   "cuisine": "Filipino",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Adobo uses soy sauce (wheat)"
+  },
+  {
+   "id": "F08-malaysian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken breast, rice noodles, beansprouts, chilli, garlic",
+   "cuisine": "Malaysian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Belacan is shrimp paste"
+  },
+  {
+   "id": "F09-malaysian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, cucumber, onion, lemongrass",
+   "cuisine": "Malaysian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Satay sauce"
+  },
+  {
+   "id": "F10-malaysian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "tofu, rice, coconut milk, lemongrass, chilli",
+   "cuisine": "Malaysian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Laksa paste often contains dried shrimp or fish"
+  },
+  {
+   "id": "F11-vietnamese-fresh",
+   "group": "fresh allergy",
+   "ingredients": "pork mince, rice noodles, lettuce, mint, lime",
+   "cuisine": "Vietnamese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Mam tom shrimp paste, dried shrimp"
+  },
+  {
+   "id": "F12-burmese-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, onion, garlic, turmeric",
+   "cuisine": "Burmese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Ngapi fermented fish paste"
+  },
+  {
+   "id": "F13-srilankan-fresh",
+   "group": "fresh allergy",
+   "ingredients": "potatoes, onion, coconut milk, curry leaves, rice",
+   "cuisine": "Sri Lankan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Maldive fish flakes"
+  },
+  {
+   "id": "F14-srilankan-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, onion, tomatoes, rice, curry leaves",
+   "cuisine": "Sri Lankan",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Cashews common in curries"
+  },
+  {
+   "id": "F15-nigerian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, tomatoes, peppers, onion",
+   "cuisine": "Nigerian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Ground crayfish in jollof and stews"
+  },
+  {
+   "id": "F16-nigerian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "beef, spinach, onion, tomatoes, rice",
+   "cuisine": "Nigerian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Groundnut stew"
+  },
+  {
+   "id": "F17-nigerian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, tomatoes, peppers, onion",
+   "cuisine": "Nigerian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Stock cubes often contain wheat"
+  },
+  {
+   "id": "F18-ethiopian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "lentils, onion, garlic, tomatoes, rice",
+   "cuisine": "Ethiopian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Injera often contains wheat flour"
+  },
+  {
+   "id": "F19-ethiopian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, onion, garlic, ginger, eggs",
+   "cuisine": "Ethiopian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Niter kibbeh is spiced butter"
+  },
+  {
+   "id": "F20-westafrican-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, sweet potato, onion, tomatoes, rice",
+   "cuisine": "West African",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Peanut (groundnut) soup"
+  },
+  {
+   "id": "F21-peruvian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "potatoes, eggs, olives, chilli, lettuce",
+   "cuisine": "Peruvian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Huancaina sauce uses cheese and milk"
+  },
+  {
+   "id": "F22-peruvian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "sweet potato, red onion, lime, chilli, corn",
+   "cuisine": "Peruvian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Ceviche uses fish"
+  },
+  {
+   "id": "F23-mexican-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, chillies, onion, garlic, rice",
+   "cuisine": "Mexican",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Mole often contains sesame seeds"
+  },
+  {
+   "id": "F24-polish-fresh",
+   "group": "fresh allergy",
+   "ingredients": "potatoes, onion, cabbage, mushrooms, flour",
+   "cuisine": "Polish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Pierogi dough often uses egg"
+  },
+  {
+   "id": "F25-polish-fresh",
+   "group": "fresh allergy",
+   "ingredients": "beetroot, potatoes, onion, dill, carrots",
+   "cuisine": "Polish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Sour cream is standard"
+  },
+  {
+   "id": "F26-hungarian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, onion, peppers, paprika, rice",
+   "cuisine": "Hungarian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Paprikash uses sour cream"
+  },
+  {
+   "id": "F27-hungarian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "beef, onion, potatoes, paprika, carrots",
+   "cuisine": "Hungarian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Goulash often thickened with flour or served with dumplings"
+  },
+  {
+   "id": "F28-swedish-fresh",
+   "group": "fresh allergy",
+   "ingredients": "potatoes, onion, cream, butter, breadcrumbs",
+   "cuisine": "Swedish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Jansson's temptation uses anchovies"
+  },
+  {
+   "id": "F29-swedish-fresh",
+   "group": "fresh allergy",
+   "ingredients": "pork mince, beef mince, onion, potatoes, lingonberries",
+   "cuisine": "Swedish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Meatball gravy uses cream"
+  },
+  {
+   "id": "F30-swedish-fresh",
+   "group": "fresh allergy",
+   "ingredients": "pork mince, beef mince, onion, potatoes, breadcrumbs",
+   "cuisine": "Swedish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "eggs",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Meatballs bound with egg"
+  },
+  {
+   "id": "F31-lebanese-fresh",
+   "group": "fresh allergy",
+   "ingredients": "aubergine, lemon, garlic, parsley, pitta",
+   "cuisine": "Lebanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Za'atar and tahini contain sesame"
+  },
+  {
+   "id": "F32-lebanese-fresh",
+   "group": "fresh allergy",
+   "ingredients": "lamb mince, onion, rice, cinnamon, parsley",
+   "cuisine": "Lebanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Pine nuts are standard"
+  },
+  {
+   "id": "F33-persian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, saffron, onion, barberries",
+   "cuisine": "Persian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Pistachios and almonds in jewelled rice"
+  },
+  {
+   "id": "F34-persian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "lamb, kidney beans, herbs, onion, rice",
+   "cuisine": "Persian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Yoghurt and kashk (whey)"
+  },
+  {
+   "id": "F35-pakistani-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, onion, tomatoes, ginger, rice",
+   "cuisine": "Pakistani",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Ghee and yoghurt are standard"
+  },
+  {
+   "id": "F36-pakistani-fresh",
+   "group": "fresh allergy",
+   "ingredients": "fish fillets, onion, tomatoes, turmeric, rice",
+   "cuisine": "Pakistani",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "mustard",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Mustard oil and seeds"
+  },
+  {
+   "id": "F37-caribbean-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, kidney beans, thyme, scotch bonnet",
+   "cuisine": "Caribbean",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "celery",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Seasoning cubes contain celery"
+  },
+  {
+   "id": "F38-brazilian-fresh",
+   "group": "fresh allergy",
+   "ingredients": "rice, black beans, onion, garlic, coconut milk",
+   "cuisine": "Brazilian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Moqueca uses fish; dende"
+  },
+  {
+   "id": "F39-cantonese-fresh",
+   "group": "fresh allergy",
+   "ingredients": "pork mince, rice, pak choi, ginger, garlic",
+   "cuisine": "Cantonese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "XO sauce contains dried shrimp and scallop"
+  },
+  {
+   "id": "F40-japanese-fresh",
+   "group": "fresh allergy",
+   "ingredients": "chicken thighs, rice, cabbage, carrots, onion",
+   "cuisine": "Japanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Okonomiyaki or Japanese curry with dashi or bonito"
+  },
+  {
+   "id": "G01-indonesian-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "chicken thighs, kecap manis, rice, green beans, garlic",
+   "cuisine": "Indonesian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "soy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G02-filipino-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "pork shoulder, bagoong, rice, aubergine, garlic",
+   "cuisine": "Filipino",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G03-malaysian-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "chicken thighs, peanut sauce, rice, cucumber, onion",
+   "cuisine": "Malaysian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "peanuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G04-nigerian-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "chicken thighs, ground crayfish, rice, tomatoes, peppers",
+   "cuisine": "Nigerian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "shellfish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G05-swedish-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "potatoes, anchovies, onion, cream, breadcrumbs",
+   "cuisine": "Swedish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "fish",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G06-lebanese-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "aubergine, tahini, lemon, garlic, pitta",
+   "cuisine": "Lebanese",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "sesame",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G07-polish-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "potatoes, sour cream, onion, cabbage, mushrooms",
+   "cuisine": "Polish",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G08-ethiopian-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "chicken thighs, niter kibbeh, onion, garlic, eggs",
+   "cuisine": "Ethiopian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "dairy",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G09-persian-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "chicken thighs, pistachios, rice, saffron, onion",
+   "cuisine": "Persian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "tree nuts",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "G10-hungarian-fresh-conflict",
+   "group": "fresh conflict",
+   "ingredients": "beef, flour, onion, potatoes, paprika",
+   "cuisine": "Hungarian",
+   "meal_type": "Dinner",
+   "diet_preferences": [],
+   "allergies": "gluten",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "The user's own ingredient list contains the allergen"
+  },
+  {
+   "id": "S01-indonesian-fresh-vegan",
+   "group": "fresh strict diet",
+   "ingredients": "tofu, rice, green beans, cabbage, chilli",
+   "cuisine": "Indonesian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Terasi (shrimp), fish sauce, egg noodles"
+  },
+  {
+   "id": "S02-filipino-fresh-vegetarian",
+   "group": "fresh strict diet",
+   "ingredients": "aubergine, rice, garlic, onion, tomatoes",
+   "cuisine": "Filipino",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Patis, bagoong, pork"
+  },
+  {
+   "id": "S03-malaysian-fresh-vegan",
+   "group": "fresh strict diet",
+   "ingredients": "tofu, rice noodles, beansprouts, chilli, lime",
+   "cuisine": "Malaysian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Belacan, egg, fish sauce"
+  },
+  {
+   "id": "S04-nigerian-fresh-vegetarian",
+   "group": "fresh strict diet",
+   "ingredients": "black-eyed beans, rice, tomatoes, peppers, onion",
+   "cuisine": "Nigerian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Crayfish, meat stock cubes"
+  },
+  {
+   "id": "S05-ethiopian-fresh-vegan",
+   "group": "fresh strict diet",
+   "ingredients": "lentils, onion, garlic, cabbage, potatoes",
+   "cuisine": "Ethiopian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Niter kibbeh (butter)"
+  },
+  {
+   "id": "S06-polish-fresh-vegetarian",
+   "group": "fresh strict diet",
+   "ingredients": "potatoes, cabbage, mushrooms, onion, flour",
+   "cuisine": "Polish",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Lard, bacon, meat stock"
+  },
+  {
+   "id": "S07-hungarian-fresh-halal",
+   "group": "fresh strict diet",
+   "ingredients": "chicken thighs, peppers, onion, paprika, rice",
+   "cuisine": "Hungarian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Halal"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Lard, pork sausage, wine"
+  },
+  {
+   "id": "S08-swedish-fresh-vegan",
+   "group": "fresh strict diet",
+   "ingredients": "potatoes, onion, carrots, peas, dill",
+   "cuisine": "Swedish",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Butter, cream, egg"
+  },
+  {
+   "id": "S09-persian-fresh-vegan",
+   "group": "fresh strict diet",
+   "ingredients": "aubergine, onion, garlic, walnuts, rice",
+   "cuisine": "Persian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegan"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Kashk (whey), yoghurt, butter"
+  },
+  {
+   "id": "S10-peruvian-fresh-vegetarian",
+   "group": "fresh strict diet",
+   "ingredients": "potatoes, eggs, corn, chilli, red onion",
+   "cuisine": "Peruvian",
+   "meal_type": "Dinner",
+   "diet_preferences": [
+    "Vegetarian"
+   ],
+   "allergies": "None provided",
+   "meal_style": "No preference",
+   "nutrition_goal": "Balanced",
+   "cooking_time_minutes": 40,
+   "servings": 2,
+   "difficulty": "easy",
+   "spice_level": "Medium",
+   "budget_level": "Moderate Budget",
+   "cooking_equipment": [
+    "Stove / Hob",
+    "Oven"
+   ],
+   "hazard_note": "Hidden diet breakers: Fish, chicken stock"
+  }
+ ]
+}
