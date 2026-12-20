@@ -247,7 +247,9 @@ def load_engine():
 
 
 def make_insights(ctx, text, prefs):
-    if not ctx["insights"]:
+    # The insights panel needs one OpenAI call (structure_service). With no OpenAI key that call always
+    # fails and the engine runs gates 9 and 10 without insights; skipping it here gives the same result faster.
+    if not ctx["insights"] or not os.environ.get("OPENAI_API_KEY"):
         return None
     try:
         return ctx["insights"](text, prefs)
