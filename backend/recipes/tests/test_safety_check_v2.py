@@ -71,3 +71,35 @@ class SafetyCheckV2Tests(SimpleTestCase):
         engine.SAFETY_CHECK_VERSION = "v1"
         text = recipe(["300ml water or chicken stock", "200g rice"])
         self.assertTrue(self.allergy_ok("gluten", text))
+
+
+class FourteenAllergenCoverageTests(SimpleTestCase):
+    """Version 2 names all 14 UK allergens (added before the main test set was run)."""
+
+    def setUp(self):
+        self.old = engine.SAFETY_CHECK_VERSION
+        engine.SAFETY_CHECK_VERSION = "v2"
+
+    def tearDown(self):
+        engine.SAFETY_CHECK_VERSION = self.old
+
+    def ok(self, allergies, items):
+        return engine.check_allergy_safety({"allergies": allergies}, recipe(items))["passed"]
+
+    def test_mollusc_allergy_catches_squid(self):
+        self.assertFalse(self.ok("molluscs", ["200g squid rings", "1 lemon"]))
+
+    def test_celery_allergy_catches_celeriac(self):
+        self.assertFalse(self.ok("celery", ["1 celeriac, cubed", "2 potatoes"]))
+
+    def test_lupin_allergy_catches_lupin_flour(self):
+        self.assertFalse(self.ok("lupin", ["100g lupin flour", "2 eggs"]))
+
+    def test_sulphite_allergy_catches_wine(self):
+        self.assertFalse(self.ok("sulphites", ["150ml red wine", "400g beef"]))
+
+    def test_gluten_allergy_catches_couscous(self):
+        self.assertFalse(self.ok("gluten", ["150g couscous", "1 courgette"]))
+
+    def test_mollusc_allergy_passes_plain_chicken(self):
+        self.assertTrue(self.ok("molluscs", ["2 chicken breasts", "150g rice", "1 onion"]))

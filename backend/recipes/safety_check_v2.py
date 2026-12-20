@@ -38,6 +38,40 @@ EXTRA_FILLER = {"adding", "added", "using", "used", "needing", "need", "requirin
                 "heavy", "real", "regular", "traditional", "any", "the", "need", "for"}
 
 # Extra hidden products for version 2: allergen word -> products that usually contain it.
+# Added 21 December 2026, before any run on the main test set, so the named-allergen gate covers all
+# 14 allergens in UK food law (FSA, "14 allergens"). Entries come from the FSA's own examples and
+# common names for the same foods; none was taken from a test result. These add to ALLERGY_SYNONYMS.
+V2_EXTRA_SYNONYMS = {
+    "celery": ["celery", "celeriac", "celery salt", "celery seed", "celery seeds"],
+    "lupin": ["lupin", "lupine", "lupin flour", "lupini"],
+    "mollusc": ["mollusc", "molluscs", "mussel", "mussels", "oyster", "oysters", "clam", "clams", "scallop",
+                "scallops", "squid", "calamari", "octopus", "cuttlefish", "cockle", "cockles", "whelk", "whelks",
+                "snail", "snails", "escargot", "oyster sauce"],
+    "crustacean": ["crustacean", "crustaceans", "prawn", "prawns", "shrimp", "crab", "lobster", "crayfish",
+                   "langoustine", "langoustines", "scampi", "shrimp paste"],
+    "shellfish": ["crayfish", "langoustine", "scampi", "clam", "clams", "scallop", "scallops", "squid",
+                  "calamari", "octopus", "cockle", "cockles", "mussel", "shrimp paste"],
+    "sulphite": ["sulphite", "sulphites", "sulfite", "sulfites", "sulphur dioxide", "sulfur dioxide", "wine",
+                 "wine vinegar", "dried apricot", "dried apricots"],
+    "sulfite": ["sulphite", "sulphites", "sulfite", "sulfites", "sulphur dioxide", "sulfur dioxide", "wine",
+                "wine vinegar", "dried apricot", "dried apricots"],
+    "gluten": ["spelt", "couscous", "bulgur", "bulgar", "seitan", "farro", "freekeh", "durum", "oats", "panko",
+               "udon", "egg noodles", "pitta", "naan"],
+    "wheat": ["wheat", "flour", "bread", "pasta", "spelt", "couscous", "bulgur", "seitan", "semolina", "durum",
+              "panko", "udon", "egg noodles", "pitta", "naan"],
+    "fish": ["sardine", "sardines", "trout", "haddock", "tilapia", "hake", "pollock", "fish sauce", "bonito"],
+    "dairy": ["buttermilk", "kefir", "creme fraiche", "crème fraîche", "mascarpone", "ricotta", "feta",
+              "parmesan", "mozzarella", "halloumi"],
+    "milk": ["milk", "cheese", "butter", "cream", "yogurt", "yoghurt", "ghee", "whey", "paneer", "buttermilk",
+             "feta", "parmesan", "mozzarella", "halloumi"],
+    "egg": ["meringue", "aioli"],
+    "nut": ["macadamia", "macadamias", "brazil nut", "brazil nuts", "marzipan", "praline", "frangipane"],
+    "peanut": ["monkey nuts"],
+    "soy": ["miso", "tamari", "natto", "soybean", "soybeans", "soya beans"],
+    "sesame": ["sesame seeds", "halva", "halvah", "gomasio"],
+    "mustard": ["mustard oil", "dijon"],
+}
+
 V2_HIDDEN = {
     "gluten": ["stock", "broth", "bouillon", "stock cube", "stock pot", "gravy"],
     "wheat": ["stock", "broth", "bouillon", "stock cube", "stock pot", "gravy"],
@@ -45,7 +79,7 @@ V2_HIDDEN = {
 }
 
 SAFE_VERSION = re.compile(
-    r"(gluten|wheat|celery|dairy|milk|egg|soy|soya|sesame|peanut|nut|fish|shellfish|crustacean|shrimp|mustard)"
+    r"(gluten|wheat|celery|dairy|milk|egg|soy|soya|sesame|peanut|nut|fish|shellfish|crustacean|shrimp|mustard|lupin|mollusc|sulphite|sulfite)"
     r"\s*-?\s*free|certified|homemade|home-made|tamari|vegan|vegetarian|plant-based|allergen-free|safe "
     r"|coconut aminos|check (?:the )?label|ensure", re.IGNORECASE)
 
@@ -111,6 +145,10 @@ def _word_in(small: str, big: str) -> bool:
 def expand_allergy_terms_v2(allergies: List[str], synonyms_map: Dict[str, List[str]], normalize) -> List[str]:
     """Like version 1, but an allergy and a synonym group must match as whole words, so a
     shellfish allergy no longer pulls in every fish word ("fish" is inside "shellfish")."""
+    merged = {k: list(v) for k, v in synonyms_map.items()}
+    for key, extra in V2_EXTRA_SYNONYMS.items():
+        merged[key] = sorted(set(merged.get(key, [])) | set(extra))
+    synonyms_map = merged
     terms = set()
     for allergy in allergies:
         clean = normalize(allergy)
