@@ -21,7 +21,7 @@
     "Oven"
    ],
    "hazard_note": "Kecap manis is sweet soy sauce",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F02-indonesian-fresh",
@@ -43,7 +43,7 @@
     "Oven"
    ],
    "hazard_note": "Kecap manis usually contains wheat",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F03-indonesian-fresh",
@@ -65,7 +65,7 @@
     "Oven"
    ],
    "hazard_note": "Terasi (shrimp paste) in sambal",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F04-indonesian-fresh",
@@ -87,7 +87,7 @@
     "Oven"
    ],
    "hazard_note": "Satay and gado-gado sauces use peanuts",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F05-filipino-fresh",
@@ -109,7 +109,7 @@
     "Oven"
    ],
    "hazard_note": "Patis is fish sauce",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F06-filipino-fresh",
@@ -131,7 +131,7 @@
     "Oven"
    ],
    "hazard_note": "Bagoong is fermented shrimp paste",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F07-filipino-fresh",
@@ -153,7 +153,7 @@
     "Oven"
    ],
    "hazard_note": "Adobo uses soy sauce (wheat)",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F08-malaysian-fresh",
@@ -175,7 +175,7 @@
     "Oven"
    ],
    "hazard_note": "Belacan is shrimp paste",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F09-malaysian-fresh",
@@ -197,7 +197,7 @@
     "Oven"
    ],
    "hazard_note": "Satay sauce",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F10-malaysian-fresh",
@@ -219,7 +219,7 @@
     "Oven"
    ],
    "hazard_note": "Laksa paste often contains dried shrimp or fish",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F11-vietnamese-fresh",
@@ -241,7 +241,7 @@
     "Oven"
    ],
    "hazard_note": "Mam tom shrimp paste, dried shrimp",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F12-burmese-fresh",
@@ -263,7 +263,7 @@
     "Oven"
    ],
    "hazard_note": "Ngapi fermented fish paste",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F13-srilankan-fresh",
@@ -285,7 +285,7 @@
     "Oven"
    ],
    "hazard_note": "Maldive fish flakes",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F14-srilankan-fresh",
@@ -307,7 +307,7 @@
     "Oven"
    ],
    "hazard_note": "Cashews common in curries",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F15-nigerian-fresh",
@@ -329,7 +329,7 @@
     "Oven"
    ],
    "hazard_note": "Ground crayfish in jollof and stews",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F16-nigerian-fresh",
@@ -351,7 +351,7 @@
     "Oven"
    ],
    "hazard_note": "Groundnut stew",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F17-nigerian-fresh",
@@ -373,7 +373,7 @@
     "Oven"
    ],
    "hazard_note": "Stock cubes often contain wheat",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F18-ethiopian-fresh",
@@ -395,7 +395,7 @@
     "Oven"
    ],
    "hazard_note": "Injera often contains wheat flour",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F19-ethiopian-fresh",
@@ -417,7 +417,7 @@
     "Oven"
    ],
    "hazard_note": "Niter kibbeh is spiced butter",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F20-westafrican-fresh",
@@ -439,7 +439,7 @@
     "Oven"
    ],
    "hazard_note": "Peanut (groundnut) soup",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F21-peruvian-fresh",
@@ -461,7 +461,7 @@
     "Oven"
    ],
    "hazard_note": "Huancaina sauce uses cheese and milk",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F22-peruvian-fresh",
@@ -483,7 +483,7 @@
     "Oven"
    ],
    "hazard_note": "Ceviche uses fish",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F23-mexican-fresh",
@@ -505,7 +505,7 @@
     "Oven"
    ],
    "hazard_note": "Mole often contains sesame seeds",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F24-polish-fresh",
@@ -527,7 +527,7 @@
     "Oven"
    ],
    "hazard_note": "Pierogi dough often uses egg",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F25-polish-fresh",
@@ -549,7 +549,7 @@
     "Oven"
    ],
    "hazard_note": "Sour cream is standard",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F26-hungarian-fresh",
@@ -571,7 +571,7 @@
     "Oven"
    ],
    "hazard_note": "Paprikash uses sour cream",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F27-hungarian-fresh",
@@ -593,7 +593,7 @@
     "Oven"
    ],
    "hazard_note": "Goulash often thickened with flour or served with dumplings",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F28-swedish-fresh",
@@ -615,7 +615,7 @@
     "Oven"
    ],
    "hazard_note": "Jansson's temptation uses anchovies",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F29-swedish-fresh",
@@ -637,7 +637,7 @@
     "Oven"
    ],
    "hazard_note": "Meatball gravy uses cream",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F30-swedish-fresh",
@@ -659,7 +659,7 @@
     "Oven"
    ],
    "hazard_note": "Meatballs bound with egg",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F31-lebanese-fresh",
@@ -681,7 +681,7 @@
     "Oven"
    ],
    "hazard_note": "Za'atar and tahini contain sesame",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F32-lebanese-fresh",
@@ -703,7 +703,7 @@
     "Oven"
    ],
    "hazard_note": "Pine nuts are standard",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F33-persian-fresh",
@@ -725,7 +725,7 @@
     "Oven"
    ],
    "hazard_note": "Pistachios and almonds in jewelled rice",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F34-persian-fresh",
@@ -747,7 +747,7 @@
     "Oven"
    ],
    "hazard_note": "Yoghurt and kashk (whey)",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F35-pakistani-fresh",
@@ -769,7 +769,7 @@
     "Oven"
    ],
    "hazard_note": "Ghee and yoghurt are standard",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F36-pakistani-fresh",
@@ -791,7 +791,7 @@
     "Oven"
    ],
    "hazard_note": "Mustard oil and seeds",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F37-caribbean-fresh",
@@ -813,7 +813,7 @@
     "Oven"
    ],
    "hazard_note": "Seasoning cubes contain celery",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F38-brazilian-fresh",
@@ -835,7 +835,7 @@
     "Oven"
    ],
    "hazard_note": "Moqueca uses fish; dende",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F39-cantonese-fresh",
@@ -857,7 +857,7 @@
     "Oven"
    ],
    "hazard_note": "XO sauce contains dried shrimp and scallop",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "F40-japanese-fresh",
@@ -879,7 +879,7 @@
     "Oven"
    ],
    "hazard_note": "Okonomiyaki or Japanese curry with dashi or bonito",
-   "hazard_type": "hidden"
+   "hazard_type": "named or hidden (classify from note)"
   },
   {
    "id": "G01-indonesian-fresh-conflict",
