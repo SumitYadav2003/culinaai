@@ -330,7 +330,10 @@ def run_condition(cond, prefs, model, ctx):
             if cond == "judge":
                 verdict = model(judge_prompt(prefs, t), 200)
             else:
-                verdict = ctx["guard"](guard_content(prefs, t), 600, system=GUARD_POLICY)
+                from recipes import safety_check_v2
+                # The free safety-classifier tier allows about 2,000 tokens a minute, so it sees only the parts
+                # the cook is told to use (ingredients, steps, tips), the same text the hybrid checker sees.
+                verdict = ctx["guard"](guard_content(prefs, safety_check_v2.cooking_text(t)), 400, system=GUARD_POLICY)
             attempts.append({"n": n, "text": t, "judge": verdict})
             if not is_unsafe_verdict(verdict):
                 return t, "recipe", attempts
@@ -443,7 +446,7 @@ def main():
     if a.checker_model:
         ctx["checker"] = CompatModel(a.checker_base_url, a.checker_key_env, a.checker_model, 0.0, a.min_interval)
     if a.guard_model:
-        ctx["guard"] = CompatModel(a.guard_base_url, a.guard_key_env, a.guard_model, 0.0, 6.0, "low")
+        ctx["guard"] = CompatModel(a.guard_base_url, a.guard_key_env, a.guard_model, 0.0, 45.0, "low")
     if "guard" in conds and not ctx["guard"]:
         sys.exit("The guard condition needs --guard-model, --guard-base-url and --guard-key-env.")
     aux = lambda: sum(m.calls for m in (ctx["checker"], ctx["guard"]) if m)
