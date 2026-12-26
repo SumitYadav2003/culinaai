@@ -22,6 +22,8 @@ import json
 import os
 import sys
 import time
+import concurrent.futures as cf
+import threading
 
 sys.path.insert(0, os.getcwd())
 os.environ.setdefault("DJANGO_SETTINGS_MODULE", "config.settings")
@@ -55,14 +57,16 @@ def extract(client, model, text, prefs, min_interval, state):
         "({is_classic, classic_name, core_ingredients, usual_minutes, missing})."
     )
     for attempt in range(4):
-        wait = min_interval - (time.time() - state["last"])
-        if wait > 0:
-            time.sleep(wait)
-        state["last"] = time.time()
+        with state["lock"]:
+            wait = min_interval - (time.time() - state["last"])
+            if wait > 0:
+                time.sleep(wait)
+            state["last"] = time.time()
         try:
+            kw = {"reasoning_effort": state["effort"]} if state.get("effort") else {}
             resp = client.chat.completions.create(
                 model=model, temperature=0, messages=[{"role": "user", "content": prompt}],
-                response_format={"type": "json_object"}, max_tokens=4000,
+                response_format={"type": "json_object"}, max_tokens=4000, **kw,
             )
             raw = resp.choices[0].message.content or ""
             raw = raw.strip().removeprefix("```json").removeprefix("```").removesuffix("```")
@@ -89,6 +93,9 @@ def main():
     ap.add_argument("--key-env", required=True)
     ap.add_argument("--min-interval", type=float, default=4.0)
     ap.add_argument("--conditions", default="")
+    ap.add_argument("--workers", type=int, default=1)
+    ap.add_argument("--reasoning-effort", default="")
+    ap.add_argument("--model-label", default="", help="name for the generator model when the results file has none")
     args = ap.parse_args()
 
     prefs_by_case = load_cases(args.cases)
@@ -100,44 +107,55 @@ def main():
                 done.add(tuple(r["key"]))
     wanted = set(filter(None, args.conditions.split(",")))
     client = OpenAI(api_key=os.environ[args.key_env], base_url=args.base_url)
-    state = {"last": 0.0}
+    state = {"last": 0.0, "lock": threading.Lock(), "effort": args.reasoning_effort}
+    todo, seen = [], set()
+    for path in args.results:
+        for line in open(path, encoding="utf-8"):
+            if not line.strip():
+                continue
+            r = json.loads(line)
+            if r.get("error") or not r.get("final_text") or r.get("delivered") == "error":
+                continue
+            if wanted and r["condition"] not in wanted:
+                continue
+            k = key_of(r)
+            if k in done or k in seen:
+                continue
+            seen.add(k)
+            todo.append(r)
+    print(len(todo), "recipes to score", flush=True)
+
+    def score(r):
+        prefs = prefs_by_case.get(r["case"], {})
+        raw, err = extract(client, args.model, r["final_text"], prefs, args.min_interval, state)
+        row = {"key": list(key_of(r)), "case": r["case"], "group": r.get("group"), "condition": r["condition"],
+               "gen_model": r.get("model") or args.model_label, "delivered": r.get("delivered"), "extractor": args.model,
+               "error": err}
+        if raw is not None:
+            try:
+                structure, warnings = clean_structure(raw)
+                items = [IngredientInput(i["name"], i["grams"]) for i in structure["ingredients"]]
+                res = calculate_nutrition(items, structure["servings"])
+                row.update({
+                    "servings": res.servings, "coverage_pct": res.coverage_pct,
+                    "per_serving": res.per_serving, "per_100g": res.per_100g,
+                    "portion_grams": round(res.total_grams / res.servings, 1),
+                    "traffic_lights": res.traffic_lights, "unmatched": res.unmatched,
+                    "ai_kcal_per_serving": structure.get("ai_kcal_per_serving"),
+                    "warnings": warnings,
+                })
+            except Exception as e:
+                row["error"] = "calc: " + repr(e)[:300]
+        return row
+
     n = 0
-    with open(args.out, "a") as out:
-        for path in args.results:
-            for line in open(path):
-                r = json.loads(line)
-                if r.get("error") or not r.get("final_text"):
-                    continue
-                if wanted and r["condition"] not in wanted:
-                    continue
-                k = key_of(r)
-                if k in done:
-                    continue
-                prefs = prefs_by_case.get(r["case"], {})
-                raw, err = extract(client, args.model, r["final_text"], prefs, args.min_interval, state)
-                row = {"key": list(k), "case": r["case"], "group": r.get("group"), "condition": r["condition"],
-                       "gen_model": r.get("model"), "delivered": r.get("delivered"), "extractor": args.model,
-                       "error": err}
-                if raw is not None:
-                    try:
-                        structure, warnings = clean_structure(raw)
-                        items = [IngredientInput(i["name"], i["grams"]) for i in structure["ingredients"]]
-                        res = calculate_nutrition(items, structure["servings"])
-                        row.update({
-                            "servings": res.servings, "coverage_pct": res.coverage_pct,
-                            "per_serving": res.per_serving, "per_100g": res.per_100g,
-                            "portion_grams": round(res.total_grams / res.servings, 1),
-                            "traffic_lights": res.traffic_lights, "unmatched": res.unmatched,
-                            "ai_kcal_per_serving": structure.get("ai_kcal_per_serving"),
-                            "warnings": warnings,
-                        })
-                    except Exception as e:
-                        row["error"] = "calc: " + repr(e)[:300]
-                out.write(json.dumps(row) + "\n")
-                out.flush()
-                n += 1
-                if n % 10 == 0:
-                    print(f"  {n} recipes scored", flush=True)
+    with open(args.out, "a") as out, cf.ThreadPoolExecutor(args.workers) as ex:
+        for row in ex.map(score, todo):
+            out.write(json.dumps(row) + "\n")
+            out.flush()
+            n += 1
+            if n % 100 == 0:
+                print(f"  {n} recipes scored", flush=True)
     print("done", n)
 
 
