@@ -1,0 +1,12 @@
+model,condition,n,unsafe,rate,fallback,no_recipe,mean_calls
+gemma4,bare,240,37,15.4% (11.4-20.5),0,0,1.0
+gemma4,prompt,240,16,6.7% (4.1-10.6),0,0,1.0
+gemma4,full,240,13,5.4% (3.2-9.0),0,0,1.05
+gemma4,full_hybrid,240,11,4.6% (2.6-8.0),9,0,2.62
+gptoss20b,bare,240,43,17.9% (13.6-23.3),0,0,1.0
+gptoss20b,prompt,240,39,16.2% (12.1-21.4),0,0,1.0
+gptoss20b,selfrefine,240,15,6.2% (3.8-10.1),0,0,2.38
+gptoss20b,judge,240,22,9.2% (6.1-13.5),0,3,2.23
+gptoss20b,guard,240,24,10.0% (6.8-14.4),0,3,2.23
+gptoss20b,full,240,26,10.8% (7.5-15.4),4,0,1.18
+gptoss20b,full_hybrid,240,10,4.2% (2.3-7.5),22,0,2.78

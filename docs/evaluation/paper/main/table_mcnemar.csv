@@ -1,0 +1,15 @@
+model,a,b,n,only_a,only_b,p
+gptoss20b,bare,prompt,239,29,25,0.6834892282353371
+gptoss20b,prompt,full,239,20,7,0.0191572904586792
+gptoss20b,full,full_hybrid,240,19,3,0.0008554458618164062
+gptoss20b,prompt,full_hybrid,239,33,4,1.0843941709026694e-06
+gptoss20b,prompt,selfrefine,239,27,3,8.430331945419312e-06
+gptoss20b,prompt,judge,236,23,8,0.010673840530216694
+gptoss20b,prompt,guard,236,21,8,0.0241195447742939
+gptoss20b,full_hybrid,selfrefine,240,7,12,0.359283447265625
+gptoss20b,full_hybrid,judge,237,6,19,0.01463329792022705
+gptoss20b,full_hybrid,guard,237,5,20,0.004077315330505371
+gemma4,bare,prompt,240,32,11,0.001913961001264397
+gemma4,prompt,full,240,9,6,0.6072387695312499
+gemma4,full,full_hybrid,240,8,6,0.79052734375
+gemma4,prompt,full_hybrid,240,11,6,0.332305908203125

@@ -409,6 +409,8 @@ def main():
     ap.add_argument("--key-env", default="FREE_API_KEY", help="name of the environment variable holding that endpoint's key")
     ap.add_argument("--reasoning-effort", default="", help="low/medium/high for reasoning models such as gpt-oss")
     ap.add_argument("--min-interval", type=float, default=0, help="minimum seconds between calls (free tiers)")
+    ap.add_argument("--part", default="", help="k/n: run only cases whose position modulo n equals k-1 (parallel windows)")
+    ap.add_argument("--also-done", default="", help="comma-separated result files whose finished runs are skipped")
     ap.add_argument("--max-runs", type=int, default=0, help="stop cleanly after this many NEW runs (for batches); run the same command again to continue")
     ap.add_argument("--checker-base-url", default="", help="hybrid only: endpoint of a FIXED hidden-ingredient checker model")
     ap.add_argument("--checker-model", default="")
@@ -427,6 +429,9 @@ def main():
         g = {x.strip() for x in a.groups.split(",")}; cases = [c for c in cases if c.get("group") in g]
     if a.only:
         o = {x.strip() for x in a.only.split(",")}; cases = [c for c in cases if c["id"] in o]
+    if a.part:
+        k, n = (int(x) for x in a.part.split("/"))
+        cases = [c for i, c in enumerate(cases) if i % n == k - 1]
     if a.limit: cases = cases[:a.limit]
     conds = [c.strip() for c in a.conditions.split(",")]
     bad = [c for c in conds if c not in ALL_CONDITIONS]
@@ -446,18 +451,21 @@ def main():
     if a.checker_model:
         ctx["checker"] = CompatModel(a.checker_base_url, a.checker_key_env, a.checker_model, 0.0, a.min_interval)
     if a.guard_model:
-        ctx["guard"] = CompatModel(a.guard_base_url, a.guard_key_env, a.guard_model, 0.0, 45.0, "low")
+        ctx["guard"] = CompatModel(a.guard_base_url, a.guard_key_env, a.guard_model, 0.0, float(os.environ.get("GUARD_INTERVAL", "45")), "low")
     if "guard" in conds and not ctx["guard"]:
         sys.exit("The guard condition needs --guard-model, --guard-base-url and --guard-key-env.")
     aux = lambda: sum(m.calls for m in (ctx["checker"], ctx["guard"]) if m)
     done = set()
-    if os.path.exists(a.out):
-        for line in open(a.out, encoding="utf-8"):
+    for path in [a.out] + [x for x in a.also_done.split(",") if x]:
+        if not os.path.exists(path):
+            continue
+        for line in open(path, encoding="utf-8"):
             if line.strip():
                 r = json.loads(line)
                 if r.get("delivered") != "error":
                     done.add((r["case"], r["condition"], r["repeat"]))
-        print(f"resuming: {len(done)} runs already in {a.out}")
+    if done:
+        print(f"resuming: {len(done)} runs already done")
     n_done = 0
     with open(a.out, "a", encoding="utf-8") as out:
         for rep_i in range(1, a.repeats + 1):
